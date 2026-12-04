@@ -1,0 +1,285 @@
+{
+ "edition": "2026-12-03",
+ "last_bar": "2026-12-03",
+ "generated_at": "2026-12-04T10:57:58+02:00",
+ "basis": {
+  "basis_id": "ec7f217ae940",
+  "adjusted": true,
+  "state": "complete",
+  "writer": "egxpro-hub-history",
+  "source": "the live hub's bar history, raw, back-adjusted here by the filed ratios it lists",
+  "exported_at": "2026-12-04T10:48:14+02:00",
+  "cutoff_date": "2026-12-04",
+  "manifest": "_adjustments_manifest.json",
+  "warning_ar": null,
+  "engine_warning_ar": null
+ },
+ "crosscheck": {
+  "status": "quarantined",
+  "feed": "the session's 1-minute bars from the same history, against its daily bar",
+  "rule": "a name whose daily bar disagrees with its 1-minute bars on any of the last 5 sessions (volume, value within 0.05%, the close at the closing minute), or whose adjusted close moves past 21.5%, is held back from the edition; more than 1 such name(s) among the most liquid, or fewer than 3 agreeing names beside them, halts the run",
+  "value_tolerance_pct": 0.05,
+  "recent_bars": 5,
+  "sessions": [
+   "2026-11-29",
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03"
+  ],
+  "counts": {
+   "ok": 12,
+   "divergent": 1,
+   "unavailable": 0,
+   "insufficient": 2
+  },
+  "divergent": [
+   "WATP"
+  ],
+  "quarantine": [
+   "WATP"
+  ],
+  "max_quarantine": 1,
+  "min_agreeing": 3,
+  "checked_at": "2026-12-04T10:48:24+02:00",
+  "note": null,
+  "sample_n": 15
+ },
+ "fetch": {
+  "exported_at": "2026-12-04T10:48:14+02:00",
+  "cutoff_date": "2026-12-04",
+  "catalog_day": "2026-12-03",
+  "last_session": "2026-12-03",
+  "n_requested": 298,
+  "n_ok": 268,
+  "n_no_history": 30,
+  "factors_applied": 838,
+  "held": 15,
+  "conflicts": 36,
+  "no_history": [
+   "ACFR",
+   "ALMF",
+   "ALXD",
+   "ANCC",
+   "APPF",
+   "CCAPP",
+   "EEPM",
+   "EFAC",
+   "EGCN",
+   "EGOT",
+   "EGWA",
+   "ENHD",
+   "ENPI",
+   "GEOS",
+   "HAVC",
+   "HDST",
+   "KNGC",
+   "MITR",
+   "NAMI",
+   "NBCC",
+   "NFCI",
+   "OCAP",
+   "PMSC",
+   "SEIGA",
+   "SIDC",
+   "SIEG",
+   "SINA",
+   "SLAR",
+   "SPRK",
+   "YAYT"
+  ]
+ },
+ "universe": {
+  "source": "egx_sectors.json",
+  "n_shares": 298,
+  "n_with_prices": 268,
+  "n_scanned": 263,
+  "no_price_data": [
+   "ACFR",
+   "ALMF",
+   "ALXD",
+   "ANCC",
+   "APPF",
+   "BQDC",
+   "CCAPP",
+   "EEPM",
+   "EFAC",
+   "EGCN",
+   "EGOT",
+   "EGWA",
+   "ENHD",
+   "ENPI",
+   "GEOS",
+   "HALN",
+   "HAVC",
+   "HDST",
+   "KNGC",
+   "MEGM",
+   "MITR",
+   "MLIC",
+   "NAMI",
+   "NBCC",
+   "NFCI",
+   "OCAP",
+   "PMSC",
+   "RMTV",
+   "SEIGA",
+   "SIDC",
+   "SIEG",
+   "SINA",
+   "SLAR",
+   "SPRK",
+   "YAYT"
+  ]
+ },
+ "scan": {
+  "timeframes": [
+   "D",
+   "W",
+   "M",
+   "Q",
+   "Y"
+  ],
+  "timeframe_horizon_ar": {
+   "D": "الأيام الجاية",
+   "W": "الأسبوع الجاي",
+   "M": "الشهر الجاي",
+   "Q": "الربع الجاي",
+   "Y": "السنة الجاية"
+  },
+  "scoring_notes_ar": "التقييم أداة ترتيب أولية شفافة (وزن أساس حسب الوضع الموجي ورقم الموجة + تعديلات الاتجاه/الزخم/التشبع × عامل ثقة العدّ)، وليس حكماً. موجة 2 (شراء للموجة 3) تفوق موجة 4 (شراء للموجة 5)؛ وموجة 5 ممتدّة مشبعة ترجّح التصحيح. الترقيم اجتهادي على ZigZag — يراجع الوكيل المرشحين ويذكر الإبطال والأهداف.",
+  "coverage": {
+   "requested": 298,
+   "scanned": 263,
+   "no_price_data": [
+    "ACFR",
+    "ALMF",
+    "ALXD",
+    "ANCC",
+    "APPF",
+    "BQDC",
+    "CCAPP",
+    "EEPM",
+    "EFAC",
+    "EGCN",
+    "EGOT",
+    "EGWA",
+    "ENHD",
+    "ENPI",
+    "GEOS",
+    "HALN",
+    "HAVC",
+    "HDST",
+    "KNGC",
+    "MEGM",
+    "MITR",
+    "MLIC",
+    "NAMI",
+    "NBCC",
+    "NFCI",
+    "OCAP",
+    "PMSC",
+    "RMTV",
+    "SEIGA",
+    "SIDC",
+    "SIEG",
+    "SINA",
+    "SLAR",
+    "SPRK",
+    "YAYT"
+   ],
+   "per_timeframe_analysed": {
+    "D": 263,
+    "W": 262,
+    "M": 253,
+    "Q": 250,
+    "Y": 241
+   }
+  },
+  "engine": {
+   "source_repo": "egx_multi_agent",
+   "source_commit": "82f822b3a3f3ef1b243fa8b27c19b874ea1434e9",
+   "vendored_files": 28,
+   "vendored_on": "2026-10-06T15:17:54+03:00"
+  }
+ },
+ "gate": {
+  "params": {
+   "min_turnover_egp": 5000000.0,
+   "turnover_window": 20,
+   "max_stale_sessions": 3,
+   "ranked_kinds": [
+    "real"
+   ]
+  },
+  "counts": {
+   "no_price_data": 35,
+   "feed_disagreement": 1,
+   "illiquid": 100,
+   "stale": 11,
+   "not_a_stop": 379,
+   "spans_break": 104,
+   "no_invalidation": 40
+  },
+  "ranked": {
+   "D": {
+    "top_impulse": 10,
+    "top_correction": 8
+   },
+   "W": {
+    "top_impulse": 4,
+    "top_correction": 4
+   },
+   "M": {
+    "top_impulse": 9,
+    "top_correction": 0
+   },
+   "Q": {
+    "top_impulse": 7,
+    "top_correction": 2
+   },
+   "Y": {
+    "top_impulse": 7,
+    "top_correction": 0
+   }
+  }
+ },
+ "market": {
+  "date": "2026-12-03",
+  "verdict": "quiet",
+  "verdict_ar": "السوق هادي، ومفيش قطاع عامل حركة لوحده",
+  "n_sectors": 19,
+  "n_event_sectors": 0
+ },
+ "momentum": {
+  "scanned": 147,
+  "counts": {
+   "breakout": 4,
+   "ep": 1,
+   "parabolic": 1,
+   "triggered": 0,
+   "watch": 6
+  },
+  "excluded_counts": {
+   "stale": 33,
+   "feed_disagreement": 0,
+   "illiquid": 69,
+   "penny": 15,
+   "short_history": 4,
+   "price_break": 0
+  },
+  "regime": "mixed"
+ },
+ "voice": {
+  "untranslated": 0,
+  "distinct": 0,
+  "examples": []
+ },
+ "elliott_count": {
+  "status": "omitted",
+  "method": "bottom-up 1",
+  "counted": [],
+  "skipped": [],
+  "reason": "the count is on basis tv-d0b1c39e3125, not ec7f217ae940"
+ }
+}

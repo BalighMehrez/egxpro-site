@@ -1,0 +1,2587 @@
+{
+ "ticker": "GSSC",
+ "name_ar": "العامة للصوامع والتخزين",
+ "name_en": "GENERAL SILOS & STORAGE",
+ "sector_en": "Food, Beverages and Tobacco",
+ "sector_ar": "أغذية و مشروبات و تبغ",
+ "edition": "2026-12-03",
+ "basis_id": "ec7f217ae940",
+ "last_close": 232.11,
+ "last_date": "2026-12-03",
+ "sessions_behind": 0,
+ "turnover_med": 1500971.65,
+ "liquid": false,
+ "price_breaks": [
+  {
+   "date": "2008-03-19",
+   "prev_close": 41.5275,
+   "close": 53.5566,
+   "move_pct": 29.0,
+   "kind": "unfiled_break",
+   "basis": "adjusted"
+  }
+ ],
+ "price_break_warning_ar": "⚠️ لسه فيه قفزة واحدة في السعر بعد التعديل، أولها يوم 2008-03-19: إجراء شركة مش متسجل أو متسجل وما اتطبقش. أي عد موجي بيعدي فوقها بيقيس تعديل إداري مش حركة سوق.",
+ "feed_disagreement_ar": null,
+ "frames": {
+  "D": {
+   "last_close": 232.11,
+   "last_date": "2026-12-03",
+   "posture": "correction_up_forming",
+   "posture_ar": "ارتداد لفوق (A-B-C) جوه اتجاه هابط، وموجة C لسه بتتكون والارتداد قرب يخلص",
+   "direction": "bearish",
+   "invalidation_kind": "repainting",
+   "invalidation_kind_ar": "⚠️ مش وقف خسارة: المستوى ده هو نفسه القمة أو القاع اللي لسه بيتكون، فلو السعر عداه المستوى بيتنقل معاه للقمة أو القاع الجديد، ومش هيتسجل عليه فشل أبدا.",
+   "invalidation_is_a_stop": false,
+   "wave_position": null,
+   "current_wave": "C (لسه بتتكون)",
+   "extended_wave": null,
+   "extension_note_ar": null,
+   "truncated": false,
+   "truncation_note_ar": null,
+   "channel": null,
+   "wave_equality_ar": null,
+   "depth_typical": false,
+   "volume_profile": {
+    "per_wave": {
+     "A": 10467,
+     "B": 8284,
+     "C": 6826
+    },
+    "flags": {
+     "breakout_volume": false
+    }
+   },
+   "momentum_signal": null,
+   "momentum_note_ar": null,
+   "personality_ar": null,
+   "fib_relationships": [],
+   "confluence_zones": [],
+   "fib_time": {
+    "spans_bars": [
+     15,
+     6,
+     6
+    ],
+    "relationships": [
+     "زمن مC ≈ 1.0× زمن مB"
+    ],
+    "next_turn": [
+     {
+      "mult": 0.618,
+      "bars_ahead": 4,
+      "date": "2026-12-08"
+     },
+     {
+      "mult": 1.0,
+      "bars_ahead": 6,
+      "date": "2026-12-11"
+     },
+     {
+      "mult": 1.618,
+      "bars_ahead": 10,
+      "date": "2026-12-18"
+     }
+    ]
+   },
+   "degree": "Minute",
+   "degree_ar": "دقيقة (Minute)",
+   "current_wave_degree": "دقيقة (Minute)",
+   "degree_note_ar": "درجة مُرسّاة بالفريم (D=الدقيقة (Minute)) — دلالية بالمدّة لا حقيقة مطلقة.",
+   "degree_consistent": true,
+   "wave_boundaries": [
+    {
+     "wave": "0",
+     "role_ar": "بداية التصحيح",
+     "date": "2026-10-26",
+     "price": 211.52,
+     "kind": "L",
+     "degree_label": "0"
+    },
+    {
+     "wave": "A",
+     "role_ar": "نهاية الموجة A",
+     "date": "2026-11-16",
+     "price": 296.0,
+     "kind": "H",
+     "degree_label": "(a)"
+    },
+    {
+     "wave": "B",
+     "role_ar": "نهاية الموجة B",
+     "date": "2026-11-24",
+     "price": 221.3,
+     "kind": "L",
+     "degree_label": "(b)"
+    },
+    {
+     "wave": "C",
+     "role_ar": "الموجة C الحالية (لسه بتتكون)",
+     "date": "2026-12-02",
+     "price": 239.85,
+     "kind": "H",
+     "degree_label": "(c)"
+    }
+   ],
+   "internal_count": {
+    "degree_source": "finer_timeframe",
+    "waves_checked": 0,
+    "waves_valid": 0,
+    "position_violations": 0,
+    "alternation_ok": null,
+    "substructure_violations": 0,
+    "internal_score": 0.5,
+    "waves": [
+     {
+      "wave": "A",
+      "from": "2026-10-26",
+      "to": "2026-11-16",
+      "expected": "motive",
+      "valid": null,
+      "note_ar": "لا تتوفّر درجة أدنى كافية للتحقق",
+      "degree_label": "a"
+     },
+     {
+      "wave": "B",
+      "from": "2026-11-16",
+      "to": "2026-11-24",
+      "expected": "corrective",
+      "valid": null,
+      "note_ar": "لا تتوفّر درجة أدنى كافية للتحقق",
+      "degree_label": "b"
+     }
+    ],
+    "note_ar": "لا درجة أدنى كافية للتحقق من التفرّع",
+    "degree": "Minuette",
+    "degree_ar": "الأدقّ (Minuette)",
+    "degree_jumps": 0
+   },
+   "entry_zone": [
+    235.601,
+    239.85
+   ],
+   "targets": [
+    {
+     "label": "موجة B (أول مقاومة)",
+     "price": 221.3
+    },
+    {
+     "label": "القمة أو القاع اللي قبل التصحيح",
+     "price": 211.52
+    },
+    {
+     "label": "امتداد 1.272",
+     "price": 203.814
+    }
+   ],
+   "target_note_ar": null,
+   "confidence": 0.34,
+   "confidence_breakdown": {
+    "structural_base": 0.42,
+    "raw_nudge": 0,
+    "capped_nudge": 0,
+    "cap": 0.2,
+    "raw_final": 0.42,
+    "calibrated": 0.34,
+    "final": 0.34,
+    "calibration": "walk-forward 60m 2021-08→2026-07",
+    "factors": []
+   },
+   "probability": 0.29,
+   "alternates": [
+    {
+     "pattern": "impulse",
+     "stage": "forming",
+     "direction_ar": "موجة دافعة صاعدة",
+     "current_wave": "3 (لسه بتتكون)",
+     "confidence": 0.36,
+     "probability": 0.26,
+     "invalidation": 221.3,
+     "entry_zone": [
+      221.3,
+      296.0
+     ],
+     "targets": [
+      364.309,
+      452.695
+     ],
+     "wave_boundaries": [
+      {
+       "wave": "0",
+       "role_ar": "بداية الموجة 1",
+       "date": "2026-10-26",
+       "price": 211.52,
+       "kind": "L"
+      },
+      {
+       "wave": "1",
+       "role_ar": "نهاية الموجة 1",
+       "date": "2026-11-16",
+       "price": 296.0,
+       "kind": "H"
+      },
+      {
+       "wave": "2",
+       "role_ar": "نهاية الموجة 2",
+       "date": "2026-11-24",
+       "price": 221.3,
+       "kind": "L"
+      },
+      {
+       "wave": "3",
+       "role_ar": "الموجة 3 الحالية (لسه بتتكون)",
+       "date": "2026-12-02",
+       "price": 239.85,
+       "kind": "H"
+      }
+     ]
+    },
+    {
+     "pattern": "impulse",
+     "stage": "forming",
+     "direction_ar": "موجة دافعة صاعدة",
+     "current_wave": "1 (لسه بتتكون)",
+     "confidence": 0.32,
+     "probability": 0.23,
+     "invalidation": 221.3,
+     "entry_zone": null,
+     "targets": [
+      252.275
+     ],
+     "wave_boundaries": [
+      {
+       "wave": "0",
+       "role_ar": "بداية الموجة 1",
+       "date": "2026-11-24",
+       "price": 221.3,
+       "kind": "L"
+      },
+      {
+       "wave": "1",
+       "role_ar": "الموجة 1 الحالية (لسه بتتكون)",
+       "date": "2026-12-02",
+       "price": 239.85,
+       "kind": "H"
+      }
+     ]
+    }
+   ],
+   "higher_degree_ar": "موجة دافعة صاعدة",
+   "subwave_wave3_motive": null,
+   "multiscale_note_ar": null,
+   "rules_all_pass": null,
+   "invalidation": 239.85,
+   "invalidation_ar": "لو اخترق قمة موجة C لفوق، يتلغي سيناريو إن النزول يكمل",
+   "dist_to_invalidation_pct": 3.3,
+   "rsi14": 38.2,
+   "trend": "downtrend",
+   "wave5_maturity_w5_over_w1": null,
+   "impulse_score": 0.084,
+   "correction_score": 0.469,
+   "price_break_warning_ar": "⚠️ لسه فيه قفزة واحدة في السعر بعد التعديل، أولها يوم 2008-03-19: إجراء شركة مش متسجل أو متسجل وما اتطبقش. أي عد موجي بيعدي فوقها بيقيس تعديل إداري مش حركة سوق.",
+   "gate": {
+    "ranked": false,
+    "reasons": [
+     "not_a_stop",
+     "illiquid"
+    ],
+    "reasons_ar": [
+     "مستوى الإلغاء هنا مش وقف خسارة: لو السعر عداه العد بيتعاد بدل ما يتلغي، فمش بيدخل الترتيب",
+     "السيولة أقل من الحد: الوسيط بتاع قيمة التداول في آخر 20 جلسة أقل من 5 مليون جنيه"
+    ]
+   }
+  },
+  "W": {
+   "last_close": 232.11,
+   "last_date": "2026-12-03",
+   "posture": "impulse_down_pullback",
+   "posture_ar": "اتجاه هابط، والسهم بيرتد دلوقتي (موجة 2 أو 4) قبل النزلة الجاية",
+   "direction": "bearish",
+   "invalidation_kind": "real",
+   "invalidation_kind_ar": "مستوى ثابت: لو السعر كسره يبقى السيناريو فشل فعلا",
+   "invalidation_is_a_stop": true,
+   "wave_position": 2,
+   "current_wave": "2 (لسه بتتكون)",
+   "extended_wave": null,
+   "extension_note_ar": null,
+   "truncated": false,
+   "truncation_note_ar": null,
+   "channel": null,
+   "wave_equality_ar": null,
+   "depth_typical": false,
+   "volume_profile": {
+    "per_wave": {
+     "1": 20783,
+     "2": 53044
+    },
+    "flags": {
+     "breakout_volume": false
+    }
+   },
+   "momentum_signal": null,
+   "momentum_note_ar": null,
+   "personality_ar": "الموجة 2: ارتداد عميق على سيولة منخفضة",
+   "fib_relationships": [],
+   "confluence_zones": [],
+   "fib_time": {
+    "spans_bars": [
+     5,
+     3
+    ],
+    "relationships": [
+     "زمن م2 ≈ 0.618× زمن م1"
+    ],
+    "next_turn": [
+     {
+      "mult": 0.618,
+      "bars_ahead": 2,
+      "date": "2026-12-03"
+     },
+     {
+      "mult": 1.0,
+      "bars_ahead": 3,
+      "date": "2026-12-10"
+     },
+     {
+      "mult": 1.618,
+      "bars_ahead": 5,
+      "date": "2026-12-24"
+     }
+    ]
+   },
+   "degree": "Minor",
+   "degree_ar": "صغرى (Minor)",
+   "current_wave_degree": "2 · صغرى (Minor)",
+   "degree_note_ar": "درجة مُرسّاة بالفريم (W=الصغرى (Minor)) — دلالية بالمدّة لا حقيقة مطلقة.",
+   "degree_consistent": true,
+   "wave_boundaries": [
+    {
+     "wave": "0",
+     "role_ar": "بداية الموجة 1",
+     "date": "2026-09-24",
+     "price": 333.9,
+     "kind": "H",
+     "degree_label": "0"
+    },
+    {
+     "wave": "1",
+     "role_ar": "نهاية الموجة 1",
+     "date": "2026-10-29",
+     "price": 211.52,
+     "kind": "L",
+     "degree_label": "1"
+    },
+    {
+     "wave": "2",
+     "role_ar": "الموجة 2 الحالية (لسه بتتكون)",
+     "date": "2026-11-19",
+     "price": 296.0,
+     "kind": "H",
+     "degree_label": "2"
+    }
+   ],
+   "internal_count": {
+    "degree_source": "finer_timeframe",
+    "waves_checked": 1,
+    "waves_valid": 0,
+    "position_violations": 0,
+    "alternation_ok": null,
+    "substructure_violations": 0,
+    "internal_score": 0.0,
+    "waves": [
+     {
+      "expected": "motive",
+      "expected_min": 5,
+      "found_subwaves": 1,
+      "valid": false,
+      "subpattern_ar": "لا تنطبق دفعة أو قطري صحيح",
+      "subpattern_type": "",
+      "source_frame": "D",
+      "subpivots": [
+       {
+        "date": "2026-09-20 00:00",
+        "price": 333.9,
+        "kind": "H"
+       },
+       {
+        "date": "2026-10-26 00:00",
+        "price": 211.52,
+        "kind": "L"
+       }
+      ],
+      "wave": "1",
+      "from": "2026-09-24",
+      "to": "2026-10-29",
+      "position_ok": true,
+      "degree_label": "(i)"
+     }
+    ],
+    "note_ar": "تحقّق تفرّع 0/1 موجة مؤكَّدة عند الدرجة الأدنى (finer_timeframe)",
+    "degree": "Minute",
+    "degree_ar": "الدقيقة (Minute)",
+    "degree_jumps": 0
+   },
+   "entry_zone": [
+    258.269,
+    287.151
+   ],
+   "targets": [
+    {
+     "label": "الموجة 3 (قد الموجة 1)",
+     "price": 187.511
+    },
+    {
+     "label": "الموجة 3 (1.618 × الموجة 1)",
+     "price": 120.465
+    },
+    {
+     "label": "الموجة 3 (2.618 × الموجة 1)",
+     "price": 11.976
+    }
+   ],
+   "target_note_ar": null,
+   "confidence": 0.46,
+   "confidence_breakdown": {
+    "structural_base": 0.62,
+    "raw_nudge": 0.0,
+    "capped_nudge": 0.0,
+    "cap": 0.2,
+    "raw_final": 0.62,
+    "calibrated": 0.46,
+    "final": 0.46,
+    "calibration": "walk-forward 60m 2021-08→2026-07",
+    "factors": [
+     {
+      "guideline": "internal_weak",
+      "delta": -0.05,
+      "reason_ar": "الموجات الفرعية لا تُظهر التفرّع المطلوب"
+     },
+     {
+      "guideline": "cross_degree_agree",
+      "delta": 0.05,
+      "reason_ar": "الاتجاه يتّفق مع الدرجة الأكبر"
+     }
+    ]
+   },
+   "probability": 0.55,
+   "alternates": [
+    {
+     "pattern": "abc",
+     "stage": null,
+     "direction_ar": "ارتداد لفوق (A-B-C) جوه اتجاه هابط",
+     "current_wave": "C (لسه بتتكون)",
+     "confidence": 0.42,
+     "probability": 0.45,
+     "invalidation": 296.0,
+     "entry_zone": [
+      285.815,
+      296.0
+     ],
+     "targets": [
+      211.52,
+      228.1,
+      209.631
+     ],
+     "wave_boundaries": [
+      {
+       "wave": "0",
+       "role_ar": "بداية التصحيح",
+       "date": "2026-06-11",
+       "price": 228.1,
+       "kind": "L"
+      },
+      {
+       "wave": "A",
+       "role_ar": "نهاية الموجة A",
+       "date": "2026-09-24",
+       "price": 333.9,
+       "kind": "H"
+      },
+      {
+       "wave": "B",
+       "role_ar": "نهاية الموجة B",
+       "date": "2026-10-29",
+       "price": 211.52,
+       "kind": "L"
+      },
+      {
+       "wave": "C",
+       "role_ar": "الموجة C الحالية (لسه بتتكون)",
+       "date": "2026-11-19",
+       "price": 296.0,
+       "kind": "H"
+      }
+     ]
+    }
+   ],
+   "higher_degree_ar": "موجة دافعة هابطة",
+   "subwave_wave3_motive": null,
+   "multiscale_note_ar": "الاتجاه ماشي مع الفريم الأكبر",
+   "rules_all_pass": true,
+   "invalidation": 333.9,
+   "invalidation_ar": "لو اخترق مستوى الإلغاء لفوق، يبقى اللي بيحصل مش مجرد ارتداد جوه اتجاه هابط",
+   "dist_to_invalidation_pct": 43.9,
+   "rsi14": 38.5,
+   "trend": "sideways",
+   "wave5_maturity_w5_over_w1": null,
+   "impulse_score": 0.086,
+   "correction_score": 0.526,
+   "price_break_warning_ar": "⚠️ لسه فيه قفزة واحدة في السعر بعد التعديل، أولها يوم 2008-03-19: إجراء شركة مش متسجل أو متسجل وما اتطبقش. أي عد موجي بيعدي فوقها بيقيس تعديل إداري مش حركة سوق.",
+   "gate": {
+    "ranked": false,
+    "reasons": [
+     "illiquid"
+    ],
+    "reasons_ar": [
+     "السيولة أقل من الحد: الوسيط بتاع قيمة التداول في آخر 20 جلسة أقل من 5 مليون جنيه"
+    ]
+   }
+  },
+  "M": {
+   "last_close": 232.11,
+   "last_date": "2026-12-31",
+   "posture": "correction_down_forming",
+   "posture_ar": "تصحيح لتحت (A-B-C) جوه اتجاه صاعد، وموجة C لسه بتتكون والتصحيح قرب يخلص",
+   "direction": "bullish",
+   "invalidation_kind": "repainting",
+   "invalidation_kind_ar": "⚠️ مش وقف خسارة: المستوى ده هو نفسه القمة أو القاع اللي لسه بيتكون، فلو السعر عداه المستوى بيتنقل معاه للقمة أو القاع الجديد، ومش هيتسجل عليه فشل أبدا.",
+   "invalidation_is_a_stop": false,
+   "wave_position": null,
+   "current_wave": "C (لسه بتتكون)",
+   "extended_wave": null,
+   "extension_note_ar": null,
+   "truncated": false,
+   "truncation_note_ar": null,
+   "channel": null,
+   "wave_equality_ar": null,
+   "depth_typical": false,
+   "volume_profile": {
+    "per_wave": {
+     "A": 164704,
+     "B": 874896,
+     "C": 78148
+    },
+    "flags": {
+     "breakout_volume": false
+    }
+   },
+   "momentum_signal": null,
+   "momentum_note_ar": null,
+   "personality_ar": null,
+   "fib_relationships": [],
+   "confluence_zones": [],
+   "fib_time": {
+    "spans_bars": [
+     10,
+     6,
+     1
+    ],
+    "relationships": [
+     "زمن مB ≈ 0.618× زمن مA"
+    ],
+    "next_turn": [
+     {
+      "mult": 0.618,
+      "bars_ahead": 1,
+      "date": "2026-11-30"
+     },
+     {
+      "mult": 1.0,
+      "bars_ahead": 1,
+      "date": "2026-11-30"
+     },
+     {
+      "mult": 1.618,
+      "bars_ahead": 2,
+      "date": "2026-12-31"
+     }
+    ]
+   },
+   "degree": "Intermediate",
+   "degree_ar": "متوسطة (Intermediate)",
+   "current_wave_degree": "متوسطة (Intermediate)",
+   "degree_note_ar": "درجة مُرسّاة بالفريم (M=المتوسطة (Intermediate)) — دلالية بالمدّة لا حقيقة مطلقة.",
+   "degree_consistent": true,
+   "wave_boundaries": [
+    {
+     "wave": "0",
+     "role_ar": "بداية التصحيح",
+     "date": "2025-05-31",
+     "price": 347.99,
+     "kind": "H",
+     "degree_label": "0"
+    },
+    {
+     "wave": "A",
+     "role_ar": "نهاية الموجة A",
+     "date": "2026-03-31",
+     "price": 205.05,
+     "kind": "L",
+     "degree_label": "(A)"
+    },
+    {
+     "wave": "B",
+     "role_ar": "نهاية الموجة B",
+     "date": "2026-09-30",
+     "price": 333.9,
+     "kind": "H",
+     "degree_label": "(B)"
+    },
+    {
+     "wave": "C",
+     "role_ar": "الموجة C الحالية (لسه بتتكون)",
+     "date": "2026-10-31",
+     "price": 211.52,
+     "kind": "L",
+     "degree_label": "(C)"
+    }
+   ],
+   "internal_count": {
+    "degree_source": "finer_timeframe",
+    "waves_checked": 2,
+    "waves_valid": 1,
+    "position_violations": 0,
+    "alternation_ok": null,
+    "substructure_violations": 1,
+    "internal_score": 0.5,
+    "waves": [
+     {
+      "expected": "motive",
+      "expected_min": 5,
+      "found_subwaves": 5,
+      "valid": false,
+      "subpattern_ar": "لا تنطبق دفعة أو قطري صحيح",
+      "subpattern_type": "",
+      "source_frame": "W",
+      "subpivots": [
+       {
+        "date": "2025-05-29 00:00",
+        "price": 347.99,
+        "kind": "H"
+       },
+       {
+        "date": "2025-07-24 00:00",
+        "price": 223.05,
+        "kind": "L"
+       },
+       {
+        "date": "2025-09-04 00:00",
+        "price": 300.0,
+        "kind": "H"
+       },
+       {
+        "date": "2026-01-15 00:00",
+        "price": 228.0,
+        "kind": "L"
+       },
+       {
+        "date": "2026-02-26 00:00",
+        "price": 249.99,
+        "kind": "H"
+       },
+       {
+        "date": "2026-03-05 00:00",
+        "price": 205.05,
+        "kind": "L"
+       }
+      ],
+      "children": [
+       {
+        "sub_wave": 1,
+        "sub_expected": "motive",
+        "expected": "motive",
+        "expected_min": 5,
+        "found_subwaves": 3,
+        "valid": false,
+        "subpattern_ar": "لا تنطبق دفعة أو قطري صحيح",
+        "subpattern_type": "",
+        "source_frame": "D",
+        "subpivots": [
+         {
+          "date": "2025-05-27 00:00",
+          "price": 347.99,
+          "kind": "H"
+         },
+         {
+          "date": "2025-06-15 00:00",
+          "price": 253.53,
+          "kind": "L"
+         },
+         {
+          "date": "2025-06-25 00:00",
+          "price": 337.0,
+          "kind": "H"
+         },
+         {
+          "date": "2025-07-20 00:00",
+          "price": 223.05,
+          "kind": "L"
+         }
+        ]
+       },
+       {
+        "sub_wave": 2,
+        "sub_expected": "corrective",
+        "expected": "corrective",
+        "expected_min": 3,
+        "found_subwaves": 3,
+        "valid": true,
+        "subpattern_ar": "تصحيح متعرّج (Zigzag، 5-3-5)",
+        "subpattern_type": "zigzag",
+        "source_frame": "D",
+        "subpivots": [
+         {
+          "date": "2025-07-20 00:00",
+          "price": 223.05,
+          "kind": "L"
+         },
+         {
+          "date": "2025-08-06 00:00",
+          "price": 249.99,
+          "kind": "H"
+         },
+         {
+          "date": "2025-08-17 00:00",
+          "price": 228.5,
+          "kind": "L"
+         },
+         {
+          "date": "2025-09-01 00:00",
+          "price": 300.0,
+          "kind": "H"
+         }
+        ]
+       },
+       {
+        "sub_wave": 3,
+        "sub_expected": "motive",
+        "expected": "motive",
+        "expected_min": 5,
+        "found_subwaves": 7,
+        "valid": false,
+        "subpattern_ar": "لا تنطبق دفعة أو قطري صحيح",
+        "subpattern_type": "",
+        "source_frame": "D",
+        "subpivots": [
+         {
+          "date": "2025-09-01 00:00",
+          "price": 300.0,
+          "kind": "H"
+         },
+         {
+          "date": "2025-09-21 00:00",
+          "price": 240.01,
+          "kind": "L"
+         },
+         {
+          "date": "2025-10-21 00:00",
+          "price": 275.0,
+          "kind": "H"
+         },
+         {
+          "date": "2025-12-01 00:00",
+          "price": 228.0,
+          "kind": "L"
+         },
+         {
+          "date": "2025-12-04 00:00",
+          "price": 290.0,
+          "kind": "H"
+         },
+         {
+          "date": "2025-12-21 00:00",
+          "price": 230.0,
+          "kind": "L"
+         },
+         {
+          "date": "2025-12-24 00:00",
+          "price": 256.9,
+          "kind": "H"
+         },
+         {
+          "date": "2026-01-15 00:00",
+          "price": 228.0,
+          "kind": "L"
+         }
+        ]
+       },
+       {
+        "sub_wave": 4,
+        "sub_expected": "corrective",
+        "expected": "corrective",
+        "expected_min": 3,
+        "found_subwaves": 1,
+        "valid": false,
+        "subpattern_ar": "أقل من ثلاث موجات — تصحيح غير مكتمل",
+        "subpattern_type": "",
+        "source_frame": "D",
+        "subpivots": [
+         {
+          "date": "2026-01-15 00:00",
+          "price": 228.0,
+          "kind": "L"
+         },
+         {
+          "date": "2026-02-23 00:00",
+          "price": 249.99,
+          "kind": "H"
+         }
+        ]
+       }
+      ],
+      "wave": "A",
+      "from": "2025-05-31",
+      "to": "2026-03-31",
+      "position_ok": true,
+      "degree_label": "A"
+     },
+     {
+      "expected": "corrective",
+      "expected_min": 3,
+      "found_subwaves": 3,
+      "valid": true,
+      "subpattern_ar": "تصحيح متعرّج (Zigzag، 5-3-5)",
+      "subpattern_type": "zigzag",
+      "source_frame": "W",
+      "subpivots": [
+       {
+        "date": "2026-03-05 00:00",
+        "price": 205.05,
+        "kind": "L"
+       },
+       {
+        "date": "2026-04-30 00:00",
+        "price": 299.0,
+        "kind": "H"
+       },
+       {
+        "date": "2026-06-11 00:00",
+        "price": 228.1,
+        "kind": "L"
+       },
+       {
+        "date": "2026-09-24 00:00",
+        "price": 333.9,
+        "kind": "H"
+       }
+      ],
+      "children": [
+       {
+        "sub_wave": 1,
+        "sub_expected": "motive",
+        "expected": "motive",
+        "expected_min": 5,
+        "found_subwaves": 1,
+        "valid": false,
+        "subpattern_ar": "لا تنطبق دفعة أو قطري صحيح",
+        "subpattern_type": "",
+        "source_frame": "D",
+        "subpivots": [
+         {
+          "date": "2026-03-01 00:00",
+          "price": 205.05,
+          "kind": "L"
+         },
+         {
+          "date": "2026-04-27 00:00",
+          "price": 299.0,
+          "kind": "H"
+         }
+        ]
+       },
+       {
+        "sub_wave": 2,
+        "sub_expected": "corrective",
+        "expected": "corrective",
+        "expected_min": 3,
+        "found_subwaves": 1,
+        "valid": false,
+        "subpattern_ar": "أقل من ثلاث موجات — تصحيح غير مكتمل",
+        "subpattern_type": "",
+        "source_frame": "D",
+        "subpivots": [
+         {
+          "date": "2026-04-27 00:00",
+          "price": 299.0,
+          "kind": "H"
+         },
+         {
+          "date": "2026-06-07 00:00",
+          "price": 228.1,
+          "kind": "L"
+         }
+        ]
+       },
+       {
+        "sub_wave": 3,
+        "sub_expected": "motive",
+        "expected": "motive",
+        "expected_min": 5,
+        "found_subwaves": 9,
+        "valid": true,
+        "subpattern_ar": "دافعة (5 موجات، قواعد صلبة سليمة)",
+        "subpattern_type": "impulse",
+        "source_frame": "D",
+        "subpivots": [
+         {
+          "date": "2026-06-07 00:00",
+          "price": 228.1,
+          "kind": "L"
+         },
+         {
+          "date": "2026-06-22 00:00",
+          "price": 256.89,
+          "kind": "H"
+         },
+         {
+          "date": "2026-06-25 00:00",
+          "price": 240.0,
+          "kind": "L"
+         },
+         {
+          "date": "2026-07-29 00:00",
+          "price": 300.0,
+          "kind": "H"
+         },
+         {
+          "date": "2026-08-09 00:00",
+          "price": 265.01,
+          "kind": "L"
+         },
+         {
+          "date": "2026-08-18 00:00",
+          "price": 301.0,
+          "kind": "H"
+         },
+         {
+          "date": "2026-09-02 00:00",
+          "price": 278.0,
+          "kind": "L"
+         },
+         {
+          "date": "2026-09-03 00:00",
+          "price": 325.0,
+          "kind": "H"
+         },
+         {
+          "date": "2026-09-14 00:00",
+          "price": 280.11,
+          "kind": "L"
+         },
+         {
+          "date": "2026-09-20 00:00",
+          "price": 333.9,
+          "kind": "H"
+         }
+        ]
+       }
+      ],
+      "substructure_ok": false,
+      "wave": "B",
+      "from": "2026-03-31",
+      "to": "2026-09-30",
+      "position_ok": true,
+      "degree_label": "B"
+     }
+    ],
+    "note_ar": "تحقّق تفرّع 1/2 موجة مؤكَّدة عند الدرجة الأدنى (finer_timeframe)؛ 1 بنية فرعية غير مطابقة",
+    "degree": "Minor",
+    "degree_ar": "الصغرى (Minor)",
+    "degree_jumps": 0
+   },
+   "entry_zone": [
+    211.52,
+    231.99
+   ],
+   "targets": [
+    {
+     "label": "موجة B (أول مقاومة)",
+     "price": 333.9
+    },
+    {
+     "label": "القمة أو القاع اللي قبل التصحيح",
+     "price": 347.99
+    },
+    {
+     "label": "امتداد 1.272",
+     "price": 385.11
+    }
+   ],
+   "target_note_ar": null,
+   "confidence": 0.304,
+   "confidence_breakdown": {
+    "structural_base": 0.42,
+    "raw_nudge": -0.05,
+    "capped_nudge": -0.05,
+    "cap": 0.2,
+    "raw_final": 0.37,
+    "calibrated": 0.304,
+    "final": 0.304,
+    "calibration": "walk-forward 60m 2021-08→2026-07",
+    "factors": [
+     {
+      "guideline": "substructure_bad",
+      "delta": -0.05,
+      "reason_ar": "ساق لا تحقّق بنيتها الفرعية المطلوبة"
+     }
+    ]
+   },
+   "probability": 0.38,
+   "alternates": [
+    {
+     "pattern": "impulse",
+     "stage": "forming",
+     "direction_ar": "موجة دافعة هابطة",
+     "current_wave": "3 (لسه بتتكون)",
+     "confidence": 0.36,
+     "probability": 0.34,
+     "invalidation": 333.9,
+     "entry_zone": [
+      205.05,
+      333.9
+     ],
+     "targets": [
+      111.987
+     ],
+     "wave_boundaries": [
+      {
+       "wave": "0",
+       "role_ar": "بداية الموجة 1",
+       "date": "2025-05-31",
+       "price": 347.99,
+       "kind": "H"
+      },
+      {
+       "wave": "1",
+       "role_ar": "نهاية الموجة 1",
+       "date": "2026-03-31",
+       "price": 205.05,
+       "kind": "L"
+      },
+      {
+       "wave": "2",
+       "role_ar": "نهاية الموجة 2",
+       "date": "2026-09-30",
+       "price": 333.9,
+       "kind": "H"
+      },
+      {
+       "wave": "3",
+       "role_ar": "الموجة 3 الحالية (لسه بتتكون)",
+       "date": "2026-10-31",
+       "price": 211.52,
+       "kind": "L"
+      }
+     ]
+    },
+    {
+     "pattern": "impulse",
+     "stage": "forming",
+     "direction_ar": "موجة دافعة صاعدة",
+     "current_wave": "2 (لسه بتتكون)",
+     "confidence": 0.304,
+     "probability": 0.28,
+     "invalidation": 205.05,
+     "entry_zone": [
+      254.271,
+      284.679
+     ],
+     "targets": [
+      344.436,
+      426.578,
+      559.493
+     ],
+     "wave_boundaries": [
+      {
+       "wave": "0",
+       "role_ar": "بداية الموجة 1",
+       "date": "2026-03-31",
+       "price": 205.05,
+       "kind": "L"
+      },
+      {
+       "wave": "1",
+       "role_ar": "نهاية الموجة 1",
+       "date": "2026-09-30",
+       "price": 333.9,
+       "kind": "H"
+      },
+      {
+       "wave": "2",
+       "role_ar": "الموجة 2 الحالية (لسه بتتكون)",
+       "date": "2026-10-31",
+       "price": 211.52,
+       "kind": "L"
+      }
+     ]
+    }
+   ],
+   "higher_degree_ar": "موجة دافعة هابطة",
+   "subwave_wave3_motive": null,
+   "multiscale_note_ar": null,
+   "rules_all_pass": null,
+   "invalidation": 211.52,
+   "invalidation_ar": "لو كسر قاع موجة C لتحت، يتلغي سيناريو إن الصعود يكمل",
+   "dist_to_invalidation_pct": 8.9,
+   "rsi14": 51.5,
+   "trend": "uptrend",
+   "wave5_maturity_w5_over_w1": null,
+   "impulse_score": 0.767,
+   "correction_score": 0.033,
+   "price_break_warning_ar": "⚠️ لسه فيه قفزة واحدة في السعر بعد التعديل، أولها يوم 2008-03-19: إجراء شركة مش متسجل أو متسجل وما اتطبقش. أي عد موجي بيعدي فوقها بيقيس تعديل إداري مش حركة سوق.",
+   "gate": {
+    "ranked": false,
+    "reasons": [
+     "not_a_stop",
+     "illiquid"
+    ],
+    "reasons_ar": [
+     "مستوى الإلغاء هنا مش وقف خسارة: لو السعر عداه العد بيتعاد بدل ما يتلغي، فمش بيدخل الترتيب",
+     "السيولة أقل من الحد: الوسيط بتاع قيمة التداول في آخر 20 جلسة أقل من 5 مليون جنيه"
+    ]
+   }
+  },
+  "Q": {
+   "last_close": 232.11,
+   "last_date": "2026-12-31",
+   "posture": "impulse_up_pullback",
+   "posture_ar": "اتجاه صاعد، والسهم بيصحح دلوقتي (موجة 2 أو 4) قبل الطلعة الجاية",
+   "direction": "bullish",
+   "invalidation_kind": "real",
+   "invalidation_kind_ar": "مستوى ثابت: لو السعر كسره يبقى السيناريو فشل فعلا",
+   "invalidation_is_a_stop": true,
+   "wave_position": 4,
+   "current_wave": "4 (لسه بتتكون)",
+   "extended_wave": null,
+   "extension_note_ar": null,
+   "truncated": false,
+   "truncation_note_ar": null,
+   "channel": {
+    "arith": {
+     "scale": "arith",
+     "wave5_target": 435.34,
+     "wave4_target": 266.537,
+     "throwover": null,
+     "exit": 0.43,
+     "contains": false,
+     "final_lower": {
+      "2": 14.469,
+      "4": 205.05
+     },
+     "final_upper": {
+      "3": 347.99,
+      "5_proj": 435.34
+     }
+    },
+    "semilog": {
+     "scale": "semilog",
+     "wave5_target": 1173.002,
+     "wave4_target": 81.018,
+     "throwover": null,
+     "exit": 1.304,
+     "contains": false,
+     "final_lower": {
+      "2": 14.469,
+      "4": 205.05
+     },
+     "final_upper": {
+      "3": 347.99,
+      "5_proj": 1173.002
+     }
+    }
+   },
+   "wave_equality_ar": null,
+   "depth_typical": false,
+   "volume_profile": {
+    "per_wave": {
+     "1": 4835527,
+     "2": 258118,
+     "3": 442674,
+     "4": 534966
+    },
+    "flags": {
+     "wave3_highest": false,
+     "breakout_volume": false
+    }
+   },
+   "momentum_signal": null,
+   "momentum_note_ar": null,
+   "personality_ar": "الموجة 4: تصريف جانبي متذبذب",
+   "fib_relationships": [],
+   "confluence_zones": [],
+   "fib_time": {
+    "spans_bars": [
+     8,
+     8,
+     21,
+     3
+    ],
+    "relationships": [
+     "زمن م2 ≈ 1.0× زمن م1"
+    ],
+    "next_turn": [
+     {
+      "mult": 0.618,
+      "bars_ahead": 2,
+      "date": "2026-09-29"
+     },
+     {
+      "mult": 1.0,
+      "bars_ahead": 3,
+      "date": "2026-12-29"
+     },
+     {
+      "mult": 1.618,
+      "bars_ahead": 5,
+      "date": "2027-06-30"
+     }
+    ]
+   },
+   "degree": "Primary",
+   "degree_ar": "رئيسية (Primary)",
+   "current_wave_degree": "④ · رئيسية (Primary)",
+   "degree_note_ar": "درجة مُرسّاة بالفريم (Q=الابتدائية (Primary)) — دلالية بالمدّة لا حقيقة مطلقة.",
+   "degree_consistent": true,
+   "wave_boundaries": [
+    {
+     "wave": "0",
+     "role_ar": "بداية الموجة 1",
+     "date": "2016-03-31",
+     "price": 9.4918,
+     "kind": "L",
+     "degree_label": "0"
+    },
+    {
+     "wave": "1",
+     "role_ar": "نهاية الموجة 1",
+     "date": "2018-03-31",
+     "price": 43.4076,
+     "kind": "H",
+     "degree_label": "①"
+    },
+    {
+     "wave": "2",
+     "role_ar": "نهاية الموجة 2",
+     "date": "2020-03-31",
+     "price": 14.4692,
+     "kind": "L",
+     "degree_label": "②"
+    },
+    {
+     "wave": "3",
+     "role_ar": "نهاية الموجة 3",
+     "date": "2025-06-30",
+     "price": 347.99,
+     "kind": "H",
+     "degree_label": "③"
+    },
+    {
+     "wave": "4",
+     "role_ar": "الموجة 4 الحالية (لسه بتتكون)",
+     "date": "2026-03-31",
+     "price": 205.05,
+     "kind": "L",
+     "degree_label": "④"
+    }
+   ],
+   "internal_count": {
+    "degree_source": "finer_timeframe",
+    "waves_checked": 3,
+    "waves_valid": 1,
+    "position_violations": 0,
+    "alternation_ok": null,
+    "substructure_violations": 1,
+    "internal_score": 0.33,
+    "waves": [
+     {
+      "expected": "motive",
+      "expected_min": 5,
+      "found_subwaves": 3,
+      "valid": false,
+      "subpattern_ar": "لا تنطبق دفعة أو قطري صحيح",
+      "subpattern_type": "",
+      "source_frame": "M",
+      "subpivots": [
+       {
+        "date": "2016-01-31 00:00",
+        "price": 9.492,
+        "kind": "L"
+       },
+       {
+        "date": "2016-07-31 00:00",
+        "price": 23.372,
+        "kind": "H"
+       },
+       {
+        "date": "2016-10-31 00:00",
+        "price": 14.286,
+        "kind": "L"
+       },
+       {
+        "date": "2018-03-31 00:00",
+        "price": 43.408,
+        "kind": "H"
+       }
+      ],
+      "children": [
+       {
+        "sub_wave": 1,
+        "sub_expected": "motive",
+        "expected": "motive",
+        "expected_min": 5,
+        "found_subwaves": 3,
+        "valid": false,
+        "subpattern_ar": "لا تنطبق دفعة أو قطري صحيح",
+        "subpattern_type": "",
+        "source_frame": "W",
+        "subpivots": [
+         {
+          "date": "2016-01-21 00:00",
+          "price": 9.492,
+          "kind": "L"
+         },
+         {
+          "date": "2016-04-07 00:00",
+          "price": 14.578,
+          "kind": "H"
+         },
+         {
+          "date": "2016-06-30 00:00",
+          "price": 11.446,
+          "kind": "L"
+         },
+         {
+          "date": "2016-07-28 00:00",
+          "price": 23.372,
+          "kind": "H"
+         }
+        ]
+       },
+       {
+        "sub_wave": 2,
+        "sub_expected": "corrective",
+        "expected": "corrective",
+        "expected_min": 3,
+        "found_subwaves": 1,
+        "valid": false,
+        "subpattern_ar": "أقل من ثلاث موجات — تصحيح غير مكتمل",
+        "subpattern_type": "",
+        "source_frame": "W",
+        "subpivots": [
+         {
+          "date": "2016-07-28 00:00",
+          "price": 23.372,
+          "kind": "H"
+         },
+         {
+          "date": "2016-10-20 00:00",
+          "price": 14.286,
+          "kind": "L"
+         }
+        ]
+       },
+       {
+        "sub_wave": 3,
+        "sub_expected": "motive",
+        "expected": "motive",
+        "expected_min": 5,
+        "found_subwaves": 11,
+        "valid": false,
+        "subpattern_ar": "لا تنطبق دفعة أو قطري صحيح",
+        "subpattern_type": "",
+        "source_frame": "W",
+        "subpivots": [
+         {
+          "date": "2016-10-20 00:00",
+          "price": 14.286,
+          "kind": "L"
+         },
+         {
+          "date": "2016-11-24 00:00",
+          "price": 20.509,
+          "kind": "H"
+         },
+         {
+          "date": "2017-01-26 00:00",
+          "price": 15.715,
+          "kind": "L"
+         },
+         {
+          "date": "2017-02-09 00:00",
+          "price": 19.344,
+          "kind": "H"
+         },
+         {
+          "date": "2017-03-02 00:00",
+          "price": 14.852,
+          "kind": "L"
+         },
+         {
+          "date": "2017-04-13 00:00",
+          "price": 25.144,
+          "kind": "H"
+         },
+         {
+          "date": "2017-05-25 00:00",
+          "price": 20.715,
+          "kind": "L"
+         },
+         {
+          "date": "2017-07-13 00:00",
+          "price": 31.213,
+          "kind": "H"
+         },
+         {
+          "date": "2017-08-24 00:00",
+          "price": 22.287,
+          "kind": "L"
+         },
+         {
+          "date": "2017-09-28 00:00",
+          "price": 26.835,
+          "kind": "H"
+         },
+         {
+          "date": "2017-10-26 00:00",
+          "price": 23.715,
+          "kind": "L"
+         },
+         {
+          "date": "2018-03-15 00:00",
+          "price": 43.408,
+          "kind": "H"
+         }
+        ]
+       }
+      ],
+      "wave": "1",
+      "from": "2016-03-31",
+      "to": "2018-03-31",
+      "position_ok": true,
+      "degree_label": "(1)"
+     },
+     {
+      "expected": "corrective",
+      "expected_min": 3,
+      "found_subwaves": 5,
+      "valid": false,
+      "subpattern_ar": "خمس موجات تكسر قاعدة «لا تتجاوز» فلا تُكوّن مثلثاً",
+      "subpattern_type": "",
+      "source_frame": "M",
+      "subpivots": [
+       {
+        "date": "2018-03-31 00:00",
+        "price": 43.408,
+        "kind": "H"
+       },
+       {
+        "date": "2018-09-30 00:00",
+        "price": 20.287,
+        "kind": "L"
+       },
+       {
+        "date": "2019-03-31 00:00",
+        "price": 28.573,
+        "kind": "H"
+       },
+       {
+        "date": "2019-09-30 00:00",
+        "price": 19.349,
+        "kind": "L"
+       },
+       {
+        "date": "2019-11-30 00:00",
+        "price": 25.715,
+        "kind": "H"
+       },
+       {
+        "date": "2020-03-31 00:00",
+        "price": 14.469,
+        "kind": "L"
+       }
+      ],
+      "children": [
+       {
+        "sub_wave": 1,
+        "sub_expected": "motive",
+        "expected": "motive",
+        "expected_min": 5,
+        "found_subwaves": 1,
+        "valid": false,
+        "subpattern_ar": "لا تنطبق دفعة أو قطري صحيح",
+        "subpattern_type": "",
+        "source_frame": "W",
+        "subpivots": [
+         {
+          "date": "2018-03-15 00:00",
+          "price": 43.408,
+          "kind": "H"
+         },
+         {
+          "date": "2018-09-20 00:00",
+          "price": 20.287,
+          "kind": "L"
+         }
+        ]
+       },
+       {
+        "sub_wave": 2,
+        "sub_expected": "corrective",
+        "expected": "corrective",
+        "expected_min": 3,
+        "found_subwaves": 3,
+        "valid": false,
+        "subpattern_ar": "تصحيح ثلاثي غير نمطي (B بين 80٪ و90٪ من A)",
+        "subpattern_type": "",
+        "source_frame": "W",
+        "subpivots": [
+         {
+          "date": "2018-09-20 00:00",
+          "price": 20.287,
+          "kind": "L"
+         },
+         {
+          "date": "2018-11-08 00:00",
+          "price": 26.001,
+          "kind": "H"
+         },
+         {
+          "date": "2018-12-06 00:00",
+          "price": 21.149,
+          "kind": "L"
+         },
+         {
+          "date": "2019-03-14 00:00",
+          "price": 28.573,
+          "kind": "H"
+         }
+        ]
+       },
+       {
+        "sub_wave": 3,
+        "sub_expected": "motive",
+        "expected": "motive",
+        "expected_min": 5,
+        "found_subwaves": 3,
+        "valid": false,
+        "subpattern_ar": "لا تنطبق دفعة أو قطري صحيح",
+        "subpattern_type": "",
+        "source_frame": "W",
+        "subpivots": [
+         {
+          "date": "2019-03-14 00:00",
+          "price": 28.573,
+          "kind": "H"
+         },
+         {
+          "date": "2019-07-18 00:00",
+          "price": 19.715,
+          "kind": "L"
+         },
+         {
+          "date": "2019-08-22 00:00",
+          "price": 23.99,
+          "kind": "H"
+         },
+         {
+          "date": "2019-09-26 00:00",
+          "price": 19.349,
+          "kind": "L"
+         }
+        ]
+       },
+       {
+        "sub_wave": 5,
+        "sub_expected": "motive",
+        "expected": "motive",
+        "expected_min": 5,
+        "found_subwaves": 3,
+        "valid": false,
+        "subpattern_ar": "لا تنطبق دفعة أو قطري صحيح",
+        "subpattern_type": "",
+        "source_frame": "W",
+        "subpivots": [
+         {
+          "date": "2019-11-14 00:00",
+          "price": 25.715,
+          "kind": "H"
+         },
+         {
+          "date": "2020-01-30 00:00",
+          "price": 20.007,
+          "kind": "L"
+         },
+         {
+          "date": "2020-02-13 00:00",
+          "price": 22.864,
+          "kind": "H"
+         },
+         {
+          "date": "2020-03-19 00:00",
+          "price": 14.469,
+          "kind": "L"
+         }
+        ]
+       }
+      ],
+      "wave": "2",
+      "from": "2018-03-31",
+      "to": "2020-03-31",
+      "position_ok": true,
+      "degree_label": "(2)"
+     },
+     {
+      "expected": "motive",
+      "expected_min": 5,
+      "found_subwaves": 9,
+      "valid": true,
+      "subpattern_ar": "دافعة (5 موجات، قواعد صلبة سليمة)",
+      "subpattern_type": "impulse",
+      "source_frame": "M",
+      "subpivots": [
+       {
+        "date": "2020-03-31 00:00",
+        "price": 14.469,
+        "kind": "L"
+       },
+       {
+        "date": "2021-02-28 00:00",
+        "price": 35.373,
+        "kind": "H"
+       },
+       {
+        "date": "2021-04-30 00:00",
+        "price": 24.744,
+        "kind": "L"
+       },
+       {
+        "date": "2022-01-31 00:00",
+        "price": 60.283,
+        "kind": "H"
+       },
+       {
+        "date": "2022-06-30 00:00",
+        "price": 37.144,
+        "kind": "L"
+       },
+       {
+        "date": "2023-01-31 00:00",
+        "price": 91.998,
+        "kind": "H"
+       },
+       {
+        "date": "2023-03-31 00:00",
+        "price": 52.288,
+        "kind": "L"
+       },
+       {
+        "date": "2024-11-30 00:00",
+        "price": 280.0,
+        "kind": "H"
+       },
+       {
+        "date": "2025-02-28 00:00",
+        "price": 141.3,
+        "kind": "L"
+       },
+       {
+        "date": "2025-05-31 00:00",
+        "price": 347.99,
+        "kind": "H"
+       }
+      ],
+      "children": [
+       {
+        "sub_wave": 1,
+        "sub_expected": "motive",
+        "expected": "motive",
+        "expected_min": 5,
+        "found_subwaves": 3,
+        "valid": false,
+        "subpattern_ar": "لا تنطبق دفعة أو قطري صحيح",
+        "subpattern_type": "",
+        "source_frame": "W",
+        "subpivots": [
+         {
+          "date": "2020-03-19 00:00",
+          "price": 14.469,
+          "kind": "L"
+         },
+         {
+          "date": "2020-05-14 00:00",
+          "price": 21.138,
+          "kind": "H"
+         },
+         {
+          "date": "2020-05-21 00:00",
+          "price": 17.144,
+          "kind": "L"
+         },
+         {
+          "date": "2021-02-04 00:00",
+          "price": 35.373,
+          "kind": "H"
+         }
+        ]
+       },
+       {
+        "sub_wave": 2,
+        "sub_expected": "corrective",
+        "expected": "corrective",
+        "expected_min": 3,
+        "found_subwaves": 1,
+        "valid": false,
+        "subpattern_ar": "أقل من ثلاث موجات — تصحيح غير مكتمل",
+        "subpattern_type": "",
+        "source_frame": "W",
+        "subpivots": [
+         {
+          "date": "2021-02-04 00:00",
+          "price": 35.373,
+          "kind": "H"
+         },
+         {
+          "date": "2021-04-15 00:00",
+          "price": 24.744,
+          "kind": "L"
+         }
+        ]
+       },
+       {
+        "sub_wave": 3,
+        "sub_expected": "motive",
+        "expected": "motive",
+        "expected_min": 5,
+        "found_subwaves": 3,
+        "valid": false,
+        "subpattern_ar": "لا تنطبق دفعة أو قطري صحيح",
+        "subpattern_type": "",
+        "source_frame": "W",
+        "subpivots": [
+         {
+          "date": "2021-04-15 00:00",
+          "price": 24.744,
+          "kind": "L"
+         },
+         {
+          "date": "2021-10-28 00:00",
+          "price": 48.574,
+          "kind": "H"
+         },
+         {
+          "date": "2021-11-18 00:00",
+          "price": 29.744,
+          "kind": "L"
+         },
+         {
+          "date": "2022-01-20 00:00",
+          "price": 60.283,
+          "kind": "H"
+         }
+        ]
+       },
+       {
+        "sub_wave": 4,
+        "sub_expected": "corrective",
+        "expected": "corrective",
+        "expected_min": 3,
+        "found_subwaves": 5,
+        "valid": true,
+        "subpattern_ar": "مثلث متماثل (Symmetrical Contracting Triangle)",
+        "subpattern_type": "triangle",
+        "source_frame": "W",
+        "subpivots": [
+         {
+          "date": "2022-01-20 00:00",
+          "price": 60.283,
+          "kind": "H"
+         },
+         {
+          "date": "2022-02-17 00:00",
+          "price": 35.43,
+          "kind": "L"
+         },
+         {
+          "date": "2022-03-24 00:00",
+          "price": 50.859,
+          "kind": "H"
+         },
+         {
+          "date": "2022-04-21 00:00",
+          "price": 37.144,
+          "kind": "L"
+         },
+         {
+          "date": "2022-05-12 00:00",
+          "price": 45.145,
+          "kind": "H"
+         },
+         {
+          "date": "2022-06-02 00:00",
+          "price": 37.144,
+          "kind": "L"
+         }
+        ],
+        "thrust_width": 24.852,
+        "triangle_thrust_note_ar": "يُتوقع بعد اكتمال المثلث اندفاع (Thrust) ≈ أوسع عرض للمثلث (~24.852) في اتجاه الترند الأكبر ونحو زمن القمة (Apex)"
+       },
+       {
+        "sub_wave": 5,
+        "sub_expected": "motive",
+        "expected": "motive",
+        "expected_min": 5,
+        "found_subwaves": 3,
+        "valid": false,
+        "subpattern_ar": "لا تنطبق دفعة أو قطري صحيح",
+        "subpattern_type": "",
+        "source_frame": "W",
+        "subpivots": [
+         {
+          "date": "2022-06-02 00:00",
+          "price": 37.144,
+          "kind": "L"
+         },
+         {
+          "date": "2022-07-28 00:00",
+          "price": 56.574,
+          "kind": "H"
+         },
+         {
+          "date": "2022-10-13 00:00",
+          "price": 46.859,
+          "kind": "L"
+         },
+         {
+          "date": "2023-01-19 00:00",
+          "price": 91.998,
+          "kind": "H"
+         }
+        ]
+       },
+       {
+        "sub_wave": 6,
+        "sub_expected": "corrective",
+        "expected": "corrective",
+        "expected_min": 3,
+        "found_subwaves": 1,
+        "valid": false,
+        "subpattern_ar": "أقل من ثلاث موجات — تصحيح غير مكتمل",
+        "subpattern_type": "",
+        "source_frame": "W",
+        "subpivots": [
+         {
+          "date": "2023-01-19 00:00",
+          "price": 91.998,
+          "kind": "H"
+         },
+         {
+          "date": "2023-03-23 00:00",
+          "price": 52.288,
+          "kind": "L"
+         }
+        ]
+       },
+       {
+        "sub_wave": 7,
+        "sub_expected": "motive",
+        "expected": "motive",
+        "expected_min": 5,
+        "found_subwaves": 11,
+        "valid": false,
+        "subpattern_ar": "لا تنطبق دفعة أو قطري صحيح",
+        "subpattern_type": "",
+        "source_frame": "W",
+        "subpivots": [
+         {
+          "date": "2023-03-23 00:00",
+          "price": 52.288,
+          "kind": "L"
+         },
+         {
+          "date": "2023-04-06 00:00",
+          "price": 73.712,
+          "kind": "H"
+         },
+         {
+          "date": "2023-05-18 00:00",
+          "price": 59.094,
+          "kind": "L"
+         },
+         {
+          "date": "2023-06-15 00:00",
+          "price": 72.003,
+          "kind": "H"
+         },
+         {
+          "date": "2023-07-06 00:00",
+          "price": 53.931,
+          "kind": "L"
+         },
+         {
+          "date": "2023-12-28 00:00",
+          "price": 156.56,
+          "kind": "H"
+         },
+         {
+          "date": "2024-01-18 00:00",
+          "price": 121.57,
+          "kind": "L"
+         },
+         {
+          "date": "2024-02-29 00:00",
+          "price": 208.74,
+          "kind": "H"
+         },
+         {
+          "date": "2024-05-16 00:00",
+          "price": 141.0,
+          "kind": "L"
+         },
+         {
+          "date": "2024-07-18 00:00",
+          "price": 170.0,
+          "kind": "H"
+         },
+         {
+          "date": "2024-10-03 00:00",
+          "price": 151.4,
+          "kind": "L"
+         },
+         {
+          "date": "2024-11-14 00:00",
+          "price": 280.0,
+          "kind": "H"
+         }
+        ]
+       },
+       {
+        "sub_wave": 8,
+        "sub_expected": "corrective",
+        "expected": "corrective",
+        "expected_min": 3,
+        "found_subwaves": 1,
+        "valid": false,
+        "subpattern_ar": "أقل من ثلاث موجات — تصحيح غير مكتمل",
+        "subpattern_type": "",
+        "source_frame": "W",
+        "subpivots": [
+         {
+          "date": "2024-11-14 00:00",
+          "price": 280.0,
+          "kind": "H"
+         },
+         {
+          "date": "2025-02-13 00:00",
+          "price": 141.3,
+          "kind": "L"
+         }
+        ]
+       },
+       {
+        "sub_wave": 9,
+        "sub_expected": "motive",
+        "expected": "motive",
+        "expected_min": 5,
+        "found_subwaves": 1,
+        "valid": false,
+        "subpattern_ar": "لا تنطبق دفعة أو قطري صحيح",
+        "subpattern_type": "",
+        "source_frame": "W",
+        "subpivots": [
+         {
+          "date": "2025-02-13 00:00",
+          "price": 141.3,
+          "kind": "L"
+         },
+         {
+          "date": "2025-05-29 00:00",
+          "price": 347.99,
+          "kind": "H"
+         }
+        ]
+       }
+      ],
+      "substructure_ok": false,
+      "wave": "3",
+      "from": "2020-03-31",
+      "to": "2025-06-30",
+      "position_ok": true,
+      "degree_label": "(3)"
+     }
+    ],
+    "note_ar": "تحقّق تفرّع 1/3 موجة مؤكَّدة عند الدرجة الأدنى (finer_timeframe)؛ 1 بنية فرعية غير مطابقة",
+    "degree": "Intermediate",
+    "degree_ar": "المتوسطة (Intermediate)",
+    "degree_jumps": 0
+   },
+   "entry_zone": [
+    181.23,
+    269.279
+   ],
+   "targets": [
+    {
+     "label": "الموجة 5 قد الموجة 1 (لأن الموجة 3 ممتدة)",
+     "price": 937.728
+    },
+    {
+     "label": "الموجة 5 (0.618 × الموجة 1)",
+     "price": 657.845
+    },
+    {
+     "label": "الموجة 5 (1.618 × الموجة 1)",
+     "price": 1390.523
+    }
+   ],
+   "target_note_ar": null,
+   "confidence": 0.46,
+   "confidence_breakdown": {
+    "structural_base": 0.65,
+    "raw_nudge": -0.05,
+    "capped_nudge": -0.05,
+    "cap": 0.2,
+    "raw_final": 0.6,
+    "calibrated": 0.46,
+    "final": 0.46,
+    "calibration": "walk-forward 60m 2021-08→2026-07",
+    "factors": [
+     {
+      "guideline": "internal_weak",
+      "delta": -0.05,
+      "reason_ar": "الموجات الفرعية لا تُظهر التفرّع المطلوب"
+     },
+     {
+      "guideline": "substructure_bad",
+      "delta": -0.05,
+      "reason_ar": "ساق لا تحقّق بنيتها الفرعية المطلوبة"
+     },
+     {
+      "guideline": "cross_degree_agree",
+      "delta": 0.05,
+      "reason_ar": "الاتجاه يتّفق مع الدرجة الأكبر"
+     }
+    ]
+   },
+   "probability": 0.43,
+   "alternates": [
+    {
+     "pattern": "impulse",
+     "stage": "forming",
+     "direction_ar": "موجة دافعة صاعدة",
+     "current_wave": "2 (لسه بتتكون)",
+     "confidence": 0.46,
+     "probability": 0.41,
+     "invalidation": 14.469,
+     "entry_zone": [
+      141.874,
+      220.585
+     ],
+     "targets": [
+      4931.534,
+      7852.501,
+      12578.985
+     ],
+     "wave_boundaries": [
+      {
+       "wave": "0",
+       "role_ar": "بداية الموجة 1",
+       "date": "2020-03-31",
+       "price": 14.4692,
+       "kind": "L"
+      },
+      {
+       "wave": "1",
+       "role_ar": "نهاية الموجة 1",
+       "date": "2025-06-30",
+       "price": 347.99,
+       "kind": "H"
+      },
+      {
+       "wave": "2",
+       "role_ar": "الموجة 2 الحالية (لسه بتتكون)",
+       "date": "2026-03-31",
+       "price": 205.05,
+       "kind": "L"
+      }
+     ]
+    },
+    {
+     "pattern": "abc",
+     "stage": null,
+     "direction_ar": "تصحيح لتحت (A-B-C) جوه اتجاه صاعد",
+     "current_wave": "C (لسه بتتكون)",
+     "confidence": 0.269,
+     "probability": 0.16,
+     "invalidation": 205.05,
+     "entry_zone": [
+      205.05,
+      229.296
+     ],
+     "targets": [
+      347.99
+     ],
+     "wave_boundaries": [
+      {
+       "wave": "0",
+       "role_ar": "بداية التصحيح",
+       "date": "2018-03-31",
+       "price": 43.4076,
+       "kind": "H"
+      },
+      {
+       "wave": "A",
+       "role_ar": "نهاية الموجة A",
+       "date": "2020-03-31",
+       "price": 14.4692,
+       "kind": "L"
+      },
+      {
+       "wave": "B",
+       "role_ar": "نهاية الموجة B",
+       "date": "2025-06-30",
+       "price": 347.99,
+       "kind": "H"
+      },
+      {
+       "wave": "C",
+       "role_ar": "الموجة C الحالية (لسه بتتكون)",
+       "date": "2026-03-31",
+       "price": 205.05,
+       "kind": "L"
+      }
+     ]
+    }
+   ],
+   "higher_degree_ar": "موجة دافعة صاعدة",
+   "subwave_wave3_motive": true,
+   "multiscale_note_ar": "الاتجاه ماشي مع الفريم الأكبر",
+   "rules_all_pass": true,
+   "invalidation": 43.408,
+   "invalidation_ar": "لو كسر مستوى الإلغاء لتحت، يبقى اللي بيحصل مش مجرد تصحيح جوه اتجاه صاعد",
+   "dist_to_invalidation_pct": 81.3,
+   "rsi14": 65.0,
+   "trend": "uptrend",
+   "wave5_maturity_w5_over_w1": null,
+   "impulse_score": 0.685,
+   "correction_score": 0.036,
+   "price_break_warning_ar": "⚠️ لسه فيه قفزة واحدة في السعر بعد التعديل، أولها يوم 2008-03-19: إجراء شركة مش متسجل أو متسجل وما اتطبقش. أي عد موجي بيعدي فوقها بيقيس تعديل إداري مش حركة سوق.",
+   "gate": {
+    "ranked": false,
+    "reasons": [
+     "illiquid"
+    ],
+    "reasons_ar": [
+     "السيولة أقل من الحد: الوسيط بتاع قيمة التداول في آخر 20 جلسة أقل من 5 مليون جنيه"
+    ]
+   }
+  },
+  "Y": {
+   "last_close": 232.11,
+   "last_date": "2026-12-31",
+   "posture": "impulse_up_motive",
+   "posture_ar": "اتجاه صاعد، والسهم في موجة دافعة (1 أو 3 أو 5) لسه بتتكون",
+   "direction": "bullish",
+   "invalidation_kind": "real",
+   "invalidation_kind_ar": "مستوى ثابت: لو السعر كسره يبقى السيناريو فشل فعلا",
+   "invalidation_is_a_stop": true,
+   "wave_position": 3,
+   "current_wave": "3 (لسه بتتكون)",
+   "extended_wave": null,
+   "extension_note_ar": null,
+   "truncated": false,
+   "truncation_note_ar": null,
+   "channel": null,
+   "wave_equality_ar": null,
+   "depth_typical": false,
+   "volume_profile": {
+    "per_wave": {
+     "1": 16290623,
+     "2": 1244428,
+     "3": 1741339
+    },
+    "flags": {
+     "wave3_highest": false,
+     "breakout_volume": false
+    }
+   },
+   "momentum_signal": null,
+   "momentum_note_ar": null,
+   "personality_ar": "الموجة 3: الأقوى — اتساع وسيولة وفجوات",
+   "fib_relationships": [],
+   "confluence_zones": [],
+   "fib_time": {
+    "spans_bars": [
+     5,
+     2,
+     5
+    ],
+    "relationships": [
+     "زمن م3 ≈ 1.0× زمن م1"
+    ],
+    "next_turn": [
+     {
+      "mult": 0.618,
+      "bars_ahead": 3,
+      "date": "2028-12-30"
+     },
+     {
+      "mult": 1.0,
+      "bars_ahead": 5,
+      "date": "2030-12-31"
+     },
+     {
+      "mult": 1.618,
+      "bars_ahead": 8,
+      "date": "2033-12-31"
+     }
+    ]
+   },
+   "degree": "Cycle",
+   "degree_ar": "دورة (Cycle)",
+   "current_wave_degree": "III · دورة (Cycle)",
+   "degree_note_ar": "درجة مُرسّاة بالفريم (Y=الدورة (Cycle)) — دلالية بالمدّة لا حقيقة مطلقة. ما فوق هذه الدرجة سياقٌ فقط (تاريخ ~20 سنة ≈ موجة Cycle واحدة).",
+   "degree_consistent": true,
+   "wave_boundaries": [
+    {
+     "wave": "0",
+     "role_ar": "بداية الموجة 1",
+     "date": "2013-12-31",
+     "price": 6.0003,
+     "kind": "L",
+     "degree_label": "0"
+    },
+    {
+     "wave": "1",
+     "role_ar": "نهاية الموجة 1",
+     "date": "2018-12-31",
+     "price": 43.4076,
+     "kind": "H",
+     "degree_label": "I"
+    },
+    {
+     "wave": "2",
+     "role_ar": "نهاية الموجة 2",
+     "date": "2020-12-31",
+     "price": 14.4692,
+     "kind": "L",
+     "degree_label": "II"
+    },
+    {
+     "wave": "3",
+     "role_ar": "الموجة 3 الحالية (لسه بتتكون)",
+     "date": "2025-12-31",
+     "price": 347.99,
+     "kind": "H",
+     "degree_label": "III"
+    }
+   ],
+   "internal_count": {
+    "degree_source": "finer_timeframe",
+    "waves_checked": 2,
+    "waves_valid": 0,
+    "position_violations": 0,
+    "alternation_ok": null,
+    "substructure_violations": 0,
+    "internal_score": 0.0,
+    "waves": [
+     {
+      "expected": "motive",
+      "expected_min": 5,
+      "found_subwaves": 3,
+      "valid": false,
+      "subpattern_ar": "لا تنطبق دفعة أو قطري صحيح",
+      "subpattern_type": "",
+      "source_frame": "Q",
+      "subpivots": [
+       {
+        "date": "2013-06-30 00:00",
+        "price": 6.0,
+        "kind": "L"
+       },
+       {
+        "date": "2014-12-31 00:00",
+        "price": 25.59,
+        "kind": "H"
+       },
+       {
+        "date": "2016-03-31 00:00",
+        "price": 9.492,
+        "kind": "L"
+       },
+       {
+        "date": "2018-03-31 00:00",
+        "price": 43.408,
+        "kind": "H"
+       }
+      ],
+      "children": [
+       {
+        "sub_wave": 1,
+        "sub_expected": "motive",
+        "expected": "motive",
+        "expected_min": 5,
+        "found_subwaves": 3,
+        "valid": false,
+        "subpattern_ar": "لا تنطبق دفعة أو قطري صحيح",
+        "subpattern_type": "",
+        "source_frame": "M",
+        "subpivots": [
+         {
+          "date": "2013-06-30 00:00",
+          "price": 6.0,
+          "kind": "L"
+         },
+         {
+          "date": "2014-02-28 00:00",
+          "price": 12.132,
+          "kind": "H"
+         },
+         {
+          "date": "2014-04-30 00:00",
+          "price": 8.057,
+          "kind": "L"
+         },
+         {
+          "date": "2014-11-30 00:00",
+          "price": 25.59,
+          "kind": "H"
+         }
+        ]
+       },
+       {
+        "sub_wave": 2,
+        "sub_expected": "corrective",
+        "expected": "corrective",
+        "expected_min": 3,
+        "found_subwaves": 3,
+        "valid": true,
+        "subpattern_ar": "تصحيح متعرّج (Zigzag، 5-3-5)",
+        "subpattern_type": "zigzag",
+        "source_frame": "M",
+        "subpivots": [
+         {
+          "date": "2014-11-30 00:00",
+          "price": 25.59,
+          "kind": "H"
+         },
+         {
+          "date": "2015-04-30 00:00",
+          "price": 11.715,
+          "kind": "L"
+         },
+         {
+          "date": "2015-08-31 00:00",
+          "price": 19.944,
+          "kind": "H"
+         },
+         {
+          "date": "2016-01-31 00:00",
+          "price": 9.492,
+          "kind": "L"
+         }
+        ]
+       },
+       {
+        "sub_wave": 3,
+        "sub_expected": "motive",
+        "expected": "motive",
+        "expected_min": 5,
+        "found_subwaves": 3,
+        "valid": false,
+        "subpattern_ar": "لا تنطبق دفعة أو قطري صحيح",
+        "subpattern_type": "",
+        "source_frame": "M",
+        "subpivots": [
+         {
+          "date": "2016-01-31 00:00",
+          "price": 9.492,
+          "kind": "L"
+         },
+         {
+          "date": "2016-07-31 00:00",
+          "price": 23.372,
+          "kind": "H"
+         },
+         {
+          "date": "2016-10-31 00:00",
+          "price": 14.286,
+          "kind": "L"
+         },
+         {
+          "date": "2018-03-31 00:00",
+          "price": 43.408,
+          "kind": "H"
+         }
+        ]
+       }
+      ],
+      "wave": "1",
+      "from": "2013-12-31",
+      "to": "2018-12-31",
+      "position_ok": true,
+      "degree_label": "①"
+     },
+     {
+      "expected": "corrective",
+      "expected_min": 3,
+      "found_subwaves": 1,
+      "valid": false,
+      "subpattern_ar": "أقل من ثلاث موجات — تصحيح غير مكتمل",
+      "subpattern_type": "",
+      "source_frame": "Q",
+      "subpivots": [
+       {
+        "date": "2018-03-31 00:00",
+        "price": 43.408,
+        "kind": "H"
+       },
+       {
+        "date": "2020-03-31 00:00",
+        "price": 14.469,
+        "kind": "L"
+       }
+      ],
+      "wave": "2",
+      "from": "2018-12-31",
+      "to": "2020-12-31",
+      "position_ok": true,
+      "degree_label": "②"
+     }
+    ],
+    "note_ar": "تحقّق تفرّع 0/2 موجة مؤكَّدة عند الدرجة الأدنى (finer_timeframe)",
+    "degree": "Primary",
+    "degree_ar": "الابتدائية (Primary)",
+    "degree_jumps": 0
+   },
+   "entry_zone": [
+    14.469,
+    43.408
+   ],
+   "targets": [],
+   "target_note_ar": "السعر عدى الأهداف المحسوبة للموجة (موجة ممتدة)، فالأهداف هنا مش موثوقة",
+   "confidence": 0.46,
+   "confidence_breakdown": {
+    "structural_base": 0.59,
+    "raw_nudge": 0.0,
+    "capped_nudge": 0.0,
+    "cap": 0.2,
+    "raw_final": 0.59,
+    "calibrated": 0.46,
+    "final": 0.46,
+    "calibration": "walk-forward 60m 2021-08→2026-07",
+    "factors": [
+     {
+      "guideline": "internal_weak",
+      "delta": -0.05,
+      "reason_ar": "الموجات الفرعية لا تُظهر التفرّع المطلوب"
+     },
+     {
+      "guideline": "cross_degree_agree",
+      "delta": 0.05,
+      "reason_ar": "الاتجاه يتّفق مع الدرجة الأكبر"
+     }
+    ]
+   },
+   "probability": 0.4,
+   "alternates": [
+    {
+     "pattern": "abc",
+     "stage": null,
+     "direction_ar": "ارتداد لفوق (A-B-C) جوه اتجاه هابط",
+     "current_wave": "C (لسه بتتكون)",
+     "confidence": 0.42,
+     "probability": 0.34,
+     "invalidation": 347.99,
+     "entry_zone": [
+      296.692,
+      347.99
+     ],
+     "targets": [
+      14.469,
+      6.0
+     ],
+     "wave_boundaries": [
+      {
+       "wave": "0",
+       "role_ar": "بداية التصحيح",
+       "date": "2013-12-31",
+       "price": 6.0003,
+       "kind": "L"
+      },
+      {
+       "wave": "A",
+       "role_ar": "نهاية الموجة A",
+       "date": "2018-12-31",
+       "price": 43.4076,
+       "kind": "H"
+      },
+      {
+       "wave": "B",
+       "role_ar": "نهاية الموجة B",
+       "date": "2020-12-31",
+       "price": 14.4692,
+       "kind": "L"
+      },
+      {
+       "wave": "C",
+       "role_ar": "الموجة C الحالية (لسه بتتكون)",
+       "date": "2025-12-31",
+       "price": 347.99,
+       "kind": "H"
+      }
+     ]
+    },
+    {
+     "pattern": "impulse",
+     "stage": "forming",
+     "direction_ar": "موجة دافعة صاعدة",
+     "current_wave": "1 (لسه بتتكون)",
+     "confidence": 0.32,
+     "probability": 0.27,
+     "invalidation": 14.469,
+     "entry_zone": null,
+     "targets": [
+      5305.158
+     ],
+     "wave_boundaries": [
+      {
+       "wave": "0",
+       "role_ar": "بداية الموجة 1",
+       "date": "2020-12-31",
+       "price": 14.4692,
+       "kind": "L"
+      },
+      {
+       "wave": "1",
+       "role_ar": "الموجة 1 الحالية (لسه بتتكون)",
+       "date": "2025-12-31",
+       "price": 347.99,
+       "kind": "H"
+      }
+     ]
+    }
+   ],
+   "higher_degree_ar": "موجة دافعة صاعدة",
+   "subwave_wave3_motive": null,
+   "multiscale_note_ar": "الاتجاه ماشي مع الفريم الأكبر",
+   "rules_all_pass": true,
+   "invalidation": 14.469,
+   "invalidation_ar": "لو السعر كسر مستوى الإلغاء لتحت، عد الموجة الصاعدة الحالية يتلغي",
+   "dist_to_invalidation_pct": 93.8,
+   "rsi14": 90.6,
+   "trend": "sideways",
+   "wave5_maturity_w5_over_w1": null,
+   "impulse_score": 0.466,
+   "correction_score": 0.036,
+   "price_break_warning_ar": "⚠️ لسه فيه قفزة واحدة في السعر بعد التعديل، أولها يوم 2008-03-19: إجراء شركة مش متسجل أو متسجل وما اتطبقش. أي عد موجي بيعدي فوقها بيقيس تعديل إداري مش حركة سوق.",
+   "gate": {
+    "ranked": false,
+    "reasons": [
+     "illiquid"
+    ],
+    "reasons_ar": [
+     "السيولة أقل من الحد: الوسيط بتاع قيمة التداول في آخر 20 جلسة أقل من 5 مليون جنيه"
+    ]
+   }
+  }
+ }
+}

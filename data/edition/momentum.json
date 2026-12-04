@@ -1,0 +1,728 @@
+{
+ "edition": "2026-12-03",
+ "basis_id": "ec7f217ae940",
+ "as_of": "2026-12-03",
+ "params": {
+  "min_price_egp": 1.0,
+  "min_adr_pct": 2.5,
+  "min_bars": 150,
+  "lookback_bars": 130,
+  "max_bar_move": 0.4,
+  "bo_min_rs": 70,
+  "bo_prior_gain": 0.3,
+  "bo_base_min": 5,
+  "bo_base_max": 45,
+  "bo_max_depth": 0.25,
+  "bo_max_retrace": 0.5,
+  "bo_tight_days": 5,
+  "bo_tight_adr_mult": 2.2,
+  "bo_max_dist_adr": 1.5,
+  "bo_min_breakout_vol": 1.3,
+  "ep_min_move": 0.1,
+  "ep_min_vol_mult": 4.0,
+  "ep_max_age": 3,
+  "ps_lookback": 20,
+  "ps_min_gain": 0.5,
+  "ps_min_ext_adr": 5.0,
+  "ps_min_up_days": 3,
+  "min_turnover_egp": 5000000.0
+ },
+ "regime": {
+  "index": "EGX30",
+  "state": "mixed",
+  "text_ar": "EGX30 بين متوسط 10 و20 جلسة، والصورة مش واضحة.",
+  "close": 50909.88,
+  "sma10": 50779.42,
+  "sma20": 51305.0,
+  "as_of": "2026-12-03"
+ },
+ "scanned": 147,
+ "counts": {
+  "breakout": 4,
+  "ep": 1,
+  "parabolic": 1,
+  "triggered": 0,
+  "watch": 6
+ },
+ "excluded_counts": {
+  "stale": 33,
+  "feed_disagreement": 0,
+  "illiquid": 69,
+  "penny": 15,
+  "short_history": 4,
+  "price_break": 0
+ },
+ "excluded": {
+  "stale": [
+   {
+    "ticker": "ACRO",
+    "last_date": "2026-12-02"
+   },
+   {
+    "ticker": "ALEX",
+    "last_date": "2026-12-02"
+   },
+   {
+    "ticker": "APPC",
+    "last_date": "2026-12-02"
+   },
+   {
+    "ticker": "BIDI",
+    "last_date": "2026-07-20"
+   },
+   {
+    "ticker": "DCRC",
+    "last_date": "2026-12-02"
+   },
+   {
+    "ticker": "DIFC",
+    "last_date": "2026-12-02"
+   },
+   {
+    "ticker": "EITP",
+    "last_date": "2026-12-02"
+   },
+   {
+    "ticker": "EPPK",
+    "last_date": "2026-09-09"
+   },
+   {
+    "ticker": "ESAC",
+    "last_date": "2026-12-02"
+   },
+   {
+    "ticker": "ESRS",
+    "last_date": "2026-12-02"
+   },
+   {
+    "ticker": "GPPL",
+    "last_date": "2026-11-15"
+   },
+   {
+    "ticker": "GTHE",
+    "last_date": "2026-12-02"
+   },
+   {
+    "ticker": "HCFI",
+    "last_date": "2026-12-02"
+   },
+   {
+    "ticker": "ICLE",
+    "last_date": "2026-10-27"
+   },
+   {
+    "ticker": "IRAX",
+    "last_date": "2026-11-30"
+   },
+   {
+    "ticker": "MEGM",
+    "last_date": "2022-04-28"
+   },
+   {
+    "ticker": "MISR",
+    "last_date": "2026-09-03"
+   },
+   {
+    "ticker": "MKIT",
+    "last_date": "2026-12-02"
+   },
+   {
+    "ticker": "NBKE",
+    "last_date": "2026-12-02"
+   },
+   {
+    "ticker": "NCGC",
+    "last_date": "2026-11-25"
+   },
+   {
+    "ticker": "NDRL",
+    "last_date": "2026-10-07"
+   },
+   {
+    "ticker": "PACH",
+    "last_date": "2026-12-02"
+   },
+   {
+    "ticker": "RMTV",
+    "last_date": "2021-12-16"
+   },
+   {
+    "ticker": "RTVC",
+    "last_date": "2026-11-11"
+   },
+   {
+    "ticker": "SAIB",
+    "last_date": "2026-11-18"
+   },
+   {
+    "ticker": "SMPP",
+    "last_date": "2026-11-25"
+   },
+   {
+    "ticker": "SNFI",
+    "last_date": "2026-12-02"
+   },
+   {
+    "ticker": "SPHT",
+    "last_date": "2026-11-02"
+   },
+   {
+    "ticker": "SUCE",
+    "last_date": "2026-12-02"
+   },
+   {
+    "ticker": "TORA",
+    "last_date": "2026-12-02"
+   },
+   {
+    "ticker": "TRTO",
+    "last_date": "2026-12-02"
+   },
+   {
+    "ticker": "UASG",
+    "last_date": "2026-12-02"
+   },
+   {
+    "ticker": "WATP",
+    "last_date": "2026-12-02"
+   }
+  ],
+  "feed_disagreement": [],
+  "illiquid": [
+   {
+    "ticker": "ACAP",
+    "turnover_med": 4307184.475
+   },
+   {
+    "ticker": "ADCI",
+    "turnover_med": 1630051.5150000001
+   },
+   {
+    "ticker": "AFDI",
+    "turnover_med": 3833836.4699999997
+   },
+   {
+    "ticker": "ALUM",
+    "turnover_med": 2443217.105
+   },
+   {
+    "ticker": "AMPI",
+    "turnover_med": 280897.69999999995
+   },
+   {
+    "ticker": "APSW",
+    "turnover_med": 289576.11
+   },
+   {
+    "ticker": "AXPH",
+    "turnover_med": 4526814.215
+   },
+   {
+    "ticker": "BIGP",
+    "turnover_med": 718082.7205
+   },
+   {
+    "ticker": "BINV",
+    "turnover_med": 2776129.05
+   },
+   {
+    "ticker": "CEFM",
+    "turnover_med": 971451.02
+   },
+   {
+    "ticker": "CFGH",
+    "turnover_med": 1817.609
+   },
+   {
+    "ticker": "CICH",
+    "turnover_med": 1303091.435
+   },
+   {
+    "ticker": "CNFN",
+    "turnover_med": 3995489.7350000003
+   },
+   {
+    "ticker": "CPCI",
+    "turnover_med": 2281191.775
+   },
+   {
+    "ticker": "DEIN",
+    "turnover_med": 253.575
+   },
+   {
+    "ticker": "DGTZ",
+    "turnover_med": 2097396.08
+   },
+   {
+    "ticker": "DOMT",
+    "turnover_med": 2193051.48
+   },
+   {
+    "ticker": "EALR",
+    "turnover_med": 2958332.5149999997
+   },
+   {
+    "ticker": "EASB",
+    "turnover_med": 3279707.9050000003
+   },
+   {
+    "ticker": "EBSC",
+    "turnover_med": 1482613.63
+   },
+   {
+    "ticker": "ECAP",
+    "turnover_med": 2055817.7600000002
+   },
+   {
+    "ticker": "EDFM",
+    "turnover_med": 514209.79000000004
+   },
+   {
+    "ticker": "EGAS",
+    "turnover_med": 3878644.655
+   },
+   {
+    "ticker": "EGBE",
+    "turnover_med": 26140.9685
+   },
+   {
+    "ticker": "EGSA",
+    "turnover_med": 4131.0
+   },
+   {
+    "ticker": "ELNA",
+    "turnover_med": 76884.0
+   },
+   {
+    "ticker": "ELWA",
+    "turnover_med": 749926.3
+   },
+   {
+    "ticker": "EOSB",
+    "turnover_med": 49949.44500000001
+   },
+   {
+    "ticker": "EPCO",
+    "turnover_med": 2689929.495
+   },
+   {
+    "ticker": "FAIT",
+    "turnover_med": 3251844.415
+   },
+   {
+    "ticker": "FAITA",
+    "turnover_med": 33748.1765
+   },
+   {
+    "ticker": "FERC",
+    "turnover_med": 3612933.7800000003
+   },
+   {
+    "ticker": "FIRE",
+    "turnover_med": 702828.17
+   },
+   {
+    "ticker": "FNAR",
+    "turnover_med": 949155.685
+   },
+   {
+    "ticker": "FTNS",
+    "turnover_med": 500329.096
+   },
+   {
+    "ticker": "GMCI",
+    "turnover_med": 311231.515
+   },
+   {
+    "ticker": "GSSC",
+    "turnover_med": 1500971.65
+   },
+   {
+    "ticker": "GTEX",
+    "turnover_med": 2344.175
+   },
+   {
+    "ticker": "IBCT",
+    "turnover_med": 472690.06
+   },
+   {
+    "ticker": "ICID",
+    "turnover_med": 1479378.6199999999
+   },
+   {
+    "ticker": "IFAP",
+    "turnover_med": 4691849.52
+   },
+   {
+    "ticker": "MFSC",
+    "turnover_med": 1211463.77
+   },
+   {
+    "ticker": "MIPH",
+    "turnover_med": 742544.625
+   },
+   {
+    "ticker": "MMAT",
+    "turnover_med": 525641.3300000001
+   },
+   {
+    "ticker": "MOIL",
+    "turnover_med": 110753.6555
+   },
+   {
+    "ticker": "NAHO",
+    "turnover_med": 6638.022000000001
+   },
+   {
+    "ticker": "NAPR",
+    "turnover_med": 4346270.24
+   },
+   {
+    "ticker": "NEDA",
+    "turnover_med": 157394.49
+   },
+   {
+    "ticker": "NHPS",
+    "turnover_med": 3779373.795
+   },
+   {
+    "ticker": "OCPH",
+    "turnover_med": 2584493.04
+   },
+   {
+    "ticker": "OLFI",
+    "turnover_med": 4371929.855
+   },
+   {
+    "ticker": "PHGC",
+    "turnover_med": 4922678.872
+   },
+   {
+    "ticker": "PHTV",
+    "turnover_med": 871023.09
+   },
+   {
+    "ticker": "RAKT",
+    "turnover_med": 174479.55
+   },
+   {
+    "ticker": "RKAZ",
+    "turnover_med": 437466.345
+   },
+   {
+    "ticker": "SCFM",
+    "turnover_med": 2169669.6
+   },
+   {
+    "ticker": "SCTS",
+    "turnover_med": 1257160.2000000002
+   },
+   {
+    "ticker": "SEIG",
+    "turnover_med": 3362965.36
+   },
+   {
+    "ticker": "SMFR",
+    "turnover_med": 3970937.9299999997
+   },
+   {
+    "ticker": "SPIN",
+    "turnover_med": 3023280.705
+   },
+   {
+    "ticker": "UBEE",
+    "turnover_med": 519304.14
+   },
+   {
+    "ticker": "UEFM",
+    "turnover_med": 888681.37
+   },
+   {
+    "ticker": "UNIT",
+    "turnover_med": 1711982.745
+   },
+   {
+    "ticker": "UPMS",
+    "turnover_med": 95945.06999999999
+   },
+   {
+    "ticker": "UTOP",
+    "turnover_med": 419489.985
+   },
+   {
+    "ticker": "VERT",
+    "turnover_med": 1762411.0699999998
+   },
+   {
+    "ticker": "VLMR",
+    "turnover_med": 70886.902
+   },
+   {
+    "ticker": "WCDF",
+    "turnover_med": 908992.9000000001
+   },
+   {
+    "ticker": "WKOL",
+    "turnover_med": 4650271.74
+   }
+  ],
+  "penny": [
+   {
+    "ticker": "AIDC",
+    "close": 0.542
+   },
+   {
+    "ticker": "AIHC",
+    "close": 0.804
+   },
+   {
+    "ticker": "ARAB",
+    "close": 0.27
+   },
+   {
+    "ticker": "ASPI",
+    "close": 0.33
+   },
+   {
+    "ticker": "COPR",
+    "close": 0.474
+   },
+   {
+    "ticker": "GDWA",
+    "close": 0.544
+   },
+   {
+    "ticker": "GGCC",
+    "close": 0.512
+   },
+   {
+    "ticker": "IEEC",
+    "close": 0.732
+   },
+   {
+    "ticker": "INEG",
+    "close": 0.346
+   },
+   {
+    "ticker": "KRDI",
+    "close": 0.34
+   },
+   {
+    "ticker": "LUTS",
+    "close": 0.592
+   },
+   {
+    "ticker": "MOED",
+    "close": 0.512
+   },
+   {
+    "ticker": "OFH",
+    "close": 0.737
+   },
+   {
+    "ticker": "SPMD",
+    "close": 0.32
+   },
+   {
+    "ticker": "UNIP",
+    "close": 0.324
+   }
+  ],
+  "short_history": [
+   {
+    "ticker": "BQDC",
+    "bars": 24
+   },
+   {
+    "ticker": "HALN",
+    "bars": 33
+   },
+   {
+    "ticker": "KORA",
+    "bars": 121
+   },
+   {
+    "ticker": "MLIC",
+    "bars": 1
+   }
+  ],
+  "price_break": []
+ },
+ "setups": [
+  {
+   "ticker": "CANA",
+   "name_ar": "بنك قناة السويس",
+   "name_en": "Suez Canal Bank",
+   "sector_en": "Banks",
+   "sector_ar": "بنوك",
+   "type": "breakout",
+   "status": "watch",
+   "trigger": 33.98,
+   "stop": 32.829,
+   "notes_ar": [
+    "طلعة قبلها +37%",
+    "قاعدة 15 جلسة، عمقها 11%",
+    "آخر 5 جلسات في مدى 6.9% بس",
+    "الفوليوم 0.76x متوسط 50 جلسة",
+    "نقطة الاختراق تحت قمة القاعدة (34.89)"
+   ],
+   "zone": {
+    "from": "2026-11-12",
+    "high": 34.89,
+    "low": 31.2
+   },
+   "close": 33.78,
+   "dist_pct": 0.59,
+   "risk_pct": 3.39,
+   "risk_adr": 1.0,
+   "adr": 3.39,
+   "rs": 88,
+   "turnover_med": 17538743.6516
+  },
+  {
+   "ticker": "ADRI",
+   "name_ar": "أراب للتنمية والاستثمار العقاري",
+   "name_en": "Arab For Development and Real Estate Development",
+   "sector_en": "SME",
+   "sector_ar": "سوق الشركات الصغيرة و المتوسطة",
+   "type": "breakout",
+   "status": "watch",
+   "trigger": 14.11,
+   "stop": 13.444,
+   "notes_ar": [
+    "طلعة قبلها +105%",
+    "قاعدة 37 جلسة، عمقها 20%",
+    "آخر 5 جلسات في مدى 10.0% بس",
+    "الفوليوم 0.83x متوسط 50 جلسة",
+    "نقطة الاختراق تحت قمة القاعدة (14.70)"
+   ],
+   "zone": {
+    "from": "2026-10-13",
+    "high": 14.7,
+    "low": 11.81
+   },
+   "close": 13.52,
+   "dist_pct": 4.36,
+   "risk_pct": 4.72,
+   "risk_adr": 1.0,
+   "adr": 4.72,
+   "rs": 88,
+   "turnover_med": 30410522.854999997
+  },
+  {
+   "ticker": "SCEM",
+   "name_ar": "اسمنت سيناء",
+   "name_en": "Sinai Cement",
+   "sector_en": "Building Materials",
+   "sector_ar": "مواد البناء",
+   "type": "breakout",
+   "status": "watch",
+   "trigger": 101.7,
+   "stop": 97.856,
+   "notes_ar": [
+    "طلعة قبلها +44%",
+    "قاعدة 13 جلسة، عمقها 13%",
+    "آخر 5 جلسات في مدى 6.5% بس",
+    "الفوليوم 0.83x متوسط 50 جلسة",
+    "نقطة الاختراق تحت قمة القاعدة (106.55)"
+   ],
+   "zone": {
+    "from": "2026-11-16",
+    "high": 106.55,
+    "low": 92.17
+   },
+   "close": 97.0,
+   "dist_pct": 4.85,
+   "risk_pct": 3.78,
+   "risk_adr": 1.0,
+   "adr": 3.78,
+   "rs": 80,
+   "turnover_med": 36499938.2
+  },
+  {
+   "ticker": "ZEOT",
+   "name_ar": "الزيوت المستخلصة",
+   "name_en": "Extracted Oils",
+   "sector_en": "Food, Beverages and Tobacco",
+   "sector_ar": "أغذية و مشروبات و تبغ",
+   "type": "breakout",
+   "status": "watch",
+   "trigger": 13.64,
+   "stop": 12.8,
+   "notes_ar": [
+    "طلعة قبلها +75%",
+    "قاعدة 6 جلسات، عمقها 11%",
+    "آخر 5 جلسات في مدى 6.6% بس",
+    "الفوليوم 0.88x متوسط 50 جلسة",
+    "نقطة الاختراق تحت قمة القاعدة (13.98)"
+   ],
+   "zone": {
+    "from": "2026-11-25",
+    "high": 13.98,
+    "low": 12.5
+   },
+   "close": 12.88,
+   "dist_pct": 5.9,
+   "risk_pct": 6.16,
+   "risk_adr": 0.9,
+   "adr": 6.87,
+   "rs": 87,
+   "turnover_med": 12973386.925
+  },
+  {
+   "ticker": "SDTI",
+   "name_ar": "شارم دريمز",
+   "name_en": "Sharm Dreams",
+   "sector_en": "Travel & Leisure",
+   "sector_ar": "سياحة وترفيه",
+   "type": "ep",
+   "status": "watch",
+   "trigger": 97.96,
+   "stop": 83.0,
+   "notes_ar": [
+    "طلع +13.1% بفوليوم 5.0x المتوسط (1 ديسمبر، من جلستين)",
+    "قفل في النص الفوقاني من مدى اليوم ده"
+   ],
+   "zone": {
+    "from": "2026-12-01",
+    "high": 97.96,
+    "low": 83.0
+   },
+   "close": 94.2,
+   "dist_pct": 3.99,
+   "risk_pct": 15.27,
+   "risk_adr": 3.62,
+   "adr": 4.22,
+   "rs": 89,
+   "turnover_med": 16267705.8
+  },
+  {
+   "ticker": "AJWA",
+   "name_ar": "اجواء",
+   "name_en": "Ajwa",
+   "sector_en": "Food, Beverages and Tobacco",
+   "sector_ar": "أغذية و مشروبات و تبغ",
+   "type": "parabolic",
+   "status": "watch",
+   "trigger": 318.48,
+   "stop": null,
+   "notes_ar": [
+    "+57% في 20 جلسة",
+    "6 إقفالات طالعة ورا بعض",
+    "بعيد عن متوسط 10 جلسات بـ1.5 أضعاف المدى اليومي المعتاد"
+   ],
+   "zone": {
+    "from": "2026-11-08",
+    "high": 327.7,
+    "low": 206.4
+   },
+   "close": 324.96,
+   "dist_pct": -1.99,
+   "risk_pct": null,
+   "risk_adr": null,
+   "adr": 8.19,
+   "rs": 100,
+   "turnover_med": 55645628.84
+  }
+ ]
+}
