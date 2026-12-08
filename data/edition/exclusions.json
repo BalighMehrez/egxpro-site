@@ -1,0 +1,3144 @@
+{
+ "edition": "2026-12-08",
+ "basis_id": "9582fc12a37e",
+ "counts": {
+  "no_price_data": 35,
+  "feed_disagreement": 1,
+  "illiquid": 110,
+  "stale": 13,
+  "not_a_stop": 377,
+  "spans_break": 104,
+  "no_invalidation": 41
+ },
+ "no_price_data": [
+  "ACFR",
+  "ALMF",
+  "ALXD",
+  "ANCC",
+  "APPF",
+  "BQDC",
+  "CCAPP",
+  "EEPM",
+  "EFAC",
+  "EGCN",
+  "EGOT",
+  "EGWA",
+  "ENHD",
+  "ENPI",
+  "GEOS",
+  "HALN",
+  "HAVC",
+  "HDST",
+  "KNGC",
+  "MEGM",
+  "MITR",
+  "MLIC",
+  "NAMI",
+  "NBCC",
+  "NFCI",
+  "OCAP",
+  "PMSC",
+  "RMTV",
+  "SEIGA",
+  "SIDC",
+  "SIEG",
+  "SINA",
+  "SLAR",
+  "SPRK",
+  "YAYT"
+ ],
+ "feed_disagreement": [
+  {
+   "ticker": "WATP",
+   "reasons": [
+    "move"
+   ],
+   "first_date": null,
+   "largest_move_pct": 645.34
+  }
+ ],
+ "illiquid": [
+  {
+   "ticker": "AALR",
+   "turnover_med": 4601244.96
+  },
+  {
+   "ticker": "ACAP",
+   "turnover_med": 2707058.305
+  },
+  {
+   "ticker": "ACRO",
+   "turnover_med": 17461.62
+  },
+  {
+   "ticker": "ADCI",
+   "turnover_med": 1550969.01
+  },
+  {
+   "ticker": "ADPC",
+   "turnover_med": 4685698.055
+  },
+  {
+   "ticker": "AFDI",
+   "turnover_med": 4933477.725000001
+  },
+  {
+   "ticker": "ALEX",
+   "turnover_med": 31775.5
+  },
+  {
+   "ticker": "ALUM",
+   "turnover_med": 2339492.8150000004
+  },
+  {
+   "ticker": "AMPI",
+   "turnover_med": 158927.69999999998
+  },
+  {
+   "ticker": "APPC",
+   "turnover_med": 20538.905
+  },
+  {
+   "ticker": "APSW",
+   "turnover_med": 258616.14
+  },
+  {
+   "ticker": "AXPH",
+   "turnover_med": 4003108.3900000006
+  },
+  {
+   "ticker": "BIDI",
+   "turnover_med": 348871.355
+  },
+  {
+   "ticker": "BIGP",
+   "turnover_med": 663288.861
+  },
+  {
+   "ticker": "BINV",
+   "turnover_med": 2776129.05
+  },
+  {
+   "ticker": "CEFM",
+   "turnover_med": 729734.115
+  },
+  {
+   "ticker": "CFGH",
+   "turnover_med": 1582.575
+  },
+  {
+   "ticker": "CICH",
+   "turnover_med": 1260742.32
+  },
+  {
+   "ticker": "CNFN",
+   "turnover_med": 2752433.88
+  },
+  {
+   "ticker": "CPCI",
+   "turnover_med": 2265856.0749999997
+  },
+  {
+   "ticker": "DCRC",
+   "turnover_med": 14531.205
+  },
+  {
+   "ticker": "DEIN",
+   "turnover_med": 253.575
+  },
+  {
+   "ticker": "DGTZ",
+   "turnover_med": 1908820.48
+  },
+  {
+   "ticker": "DIFC",
+   "turnover_med": 9062.025
+  },
+  {
+   "ticker": "DOMT",
+   "turnover_med": 1402695.0
+  },
+  {
+   "ticker": "EALR",
+   "turnover_med": 2634118.56
+  },
+  {
+   "ticker": "EASB",
+   "turnover_med": 2902711.9349999996
+  },
+  {
+   "ticker": "EBSC",
+   "turnover_med": 1213416.635
+  },
+  {
+   "ticker": "ECAP",
+   "turnover_med": 1572080.8399999999
+  },
+  {
+   "ticker": "EDFM",
+   "turnover_med": 490005.95999999996
+  },
+  {
+   "ticker": "EGAS",
+   "turnover_med": 4009035.84
+  },
+  {
+   "ticker": "EGBE",
+   "turnover_med": 28221.387
+  },
+  {
+   "ticker": "EGSA",
+   "turnover_med": 3793.5
+  },
+  {
+   "ticker": "EHDR",
+   "turnover_med": 4829105.125
+  },
+  {
+   "ticker": "EITP",
+   "turnover_med": 2716.3799999999997
+  },
+  {
+   "ticker": "ELNA",
+   "turnover_med": 67905.6
+  },
+  {
+   "ticker": "ELWA",
+   "turnover_med": 728213.615
+  },
+  {
+   "ticker": "EOSB",
+   "turnover_med": 49949.44500000001
+  },
+  {
+   "ticker": "EPCO",
+   "turnover_med": 2202270.15
+  },
+  {
+   "ticker": "EPPK",
+   "turnover_med": 898961.8400000001
+  },
+  {
+   "ticker": "ESAC",
+   "turnover_med": 31909.85
+  },
+  {
+   "ticker": "ESRS",
+   "turnover_med": 296311.5
+  },
+  {
+   "ticker": "FAIT",
+   "turnover_med": 2432013.2
+  },
+  {
+   "ticker": "FAITA",
+   "turnover_med": 24655.788
+  },
+  {
+   "ticker": "FERC",
+   "turnover_med": 1956406.125
+  },
+  {
+   "ticker": "FIRE",
+   "turnover_med": 571380.52
+  },
+  {
+   "ticker": "FNAR",
+   "turnover_med": 789526.0499999999
+  },
+  {
+   "ticker": "FTNS",
+   "turnover_med": 401602.204
+  },
+  {
+   "ticker": "GMCI",
+   "turnover_med": 265916.665
+  },
+  {
+   "ticker": "GPPL",
+   "turnover_med": 951.3
+  },
+  {
+   "ticker": "GSSC",
+   "turnover_med": 1380933.95
+  },
+  {
+   "ticker": "GTEX",
+   "turnover_med": 1681.6150000000002
+  },
+  {
+   "ticker": "GTHE",
+   "turnover_med": 21250.5
+  },
+  {
+   "ticker": "HCFI",
+   "turnover_med": 795214.5
+  },
+  {
+   "ticker": "IBCT",
+   "turnover_med": 441090.18500000006
+  },
+  {
+   "ticker": "ICID",
+   "turnover_med": 1803450.7799999998
+  },
+  {
+   "ticker": "ICLE",
+   "turnover_med": 165.48
+  },
+  {
+   "ticker": "IDRE",
+   "turnover_med": 3869717.24
+  },
+  {
+   "ticker": "IFAP",
+   "turnover_med": 4210419.2
+  },
+  {
+   "ticker": "IRAX",
+   "turnover_med": 6875.03
+  },
+  {
+   "ticker": "KWIN",
+   "turnover_med": 4000021.58
+  },
+  {
+   "ticker": "MFSC",
+   "turnover_med": 844944.915
+  },
+  {
+   "ticker": "MIPH",
+   "turnover_med": 709946.3
+  },
+  {
+   "ticker": "MISR",
+   "turnover_med": 319.58
+  },
+  {
+   "ticker": "MKIT",
+   "turnover_med": 10014.45
+  },
+  {
+   "ticker": "MMAT",
+   "turnover_med": 525641.3300000001
+  },
+  {
+   "ticker": "MOIL",
+   "turnover_med": 110753.6555
+  },
+  {
+   "ticker": "MOSC",
+   "turnover_med": 3655822.67
+  },
+  {
+   "ticker": "NAHO",
+   "turnover_med": 6467.802
+  },
+  {
+   "ticker": "NAPR",
+   "turnover_med": 3610912.77
+  },
+  {
+   "ticker": "NBKE",
+   "turnover_med": 14313.375
+  },
+  {
+   "ticker": "NCGC",
+   "turnover_med": 19850.0
+  },
+  {
+   "ticker": "NDRL",
+   "turnover_med": 185.255
+  },
+  {
+   "ticker": "NEDA",
+   "turnover_med": 107369.16
+  },
+  {
+   "ticker": "NHPS",
+   "turnover_med": 2932330.79
+  },
+  {
+   "ticker": "OBRI",
+   "turnover_med": 4982758.17
+  },
+  {
+   "ticker": "OCPH",
+   "turnover_med": 1561056.03
+  },
+  {
+   "ticker": "ODIN",
+   "turnover_med": 3585067.2899999996
+  },
+  {
+   "ticker": "OLFI",
+   "turnover_med": 3353346.7800000003
+  },
+  {
+   "ticker": "PACH",
+   "turnover_med": 18867.0
+  },
+  {
+   "ticker": "PHGC",
+   "turnover_med": 4922678.872
+  },
+  {
+   "ticker": "PHTV",
+   "turnover_med": 1211360.0
+  },
+  {
+   "ticker": "RAKT",
+   "turnover_med": 196139.655
+  },
+  {
+   "ticker": "RKAZ",
+   "turnover_med": 407822.70499999996
+  },
+  {
+   "ticker": "RTVC",
+   "turnover_med": 2329536.88
+  },
+  {
+   "ticker": "SAIB",
+   "turnover_med": 123.97
+  },
+  {
+   "ticker": "SCFM",
+   "turnover_med": 2151526.72
+  },
+  {
+   "ticker": "SCTS",
+   "turnover_med": 1257160.2000000002
+  },
+  {
+   "ticker": "SEIG",
+   "turnover_med": 2046280.4449999998
+  },
+  {
+   "ticker": "SMFR",
+   "turnover_med": 3970937.9299999997
+  },
+  {
+   "ticker": "SMPP",
+   "turnover_med": 1816.2
+  },
+  {
+   "ticker": "SNFI",
+   "turnover_med": 64618.575000000004
+  },
+  {
+   "ticker": "SPHT",
+   "turnover_med": 979.37
+  },
+  {
+   "ticker": "SPIN",
+   "turnover_med": 3023280.705
+  },
+  {
+   "ticker": "SPMD",
+   "turnover_med": 4800693.4435
+  },
+  {
+   "ticker": "SUCE",
+   "turnover_med": 447333.5
+  },
+  {
+   "ticker": "TORA",
+   "turnover_med": 548270.405
+  },
+  {
+   "ticker": "TRTO",
+   "turnover_med": 1318.1999999999998
+  },
+  {
+   "ticker": "UASG",
+   "turnover_med": 33657.745
+  },
+  {
+   "ticker": "UBEE",
+   "turnover_med": 654914.65
+  },
+  {
+   "ticker": "UEFM",
+   "turnover_med": 711034.345
+  },
+  {
+   "ticker": "UNIP",
+   "turnover_med": 4340067.585
+  },
+  {
+   "ticker": "UNIT",
+   "turnover_med": 1711982.745
+  },
+  {
+   "ticker": "UPMS",
+   "turnover_med": 77334.065
+  },
+  {
+   "ticker": "UTOP",
+   "turnover_med": 266742.19
+  },
+  {
+   "ticker": "VERT",
+   "turnover_med": 1747140.28
+  },
+  {
+   "ticker": "VLMR",
+   "turnover_med": 74260.08
+  },
+  {
+   "ticker": "WATP",
+   "turnover_med": 7866.0
+  },
+  {
+   "ticker": "WCDF",
+   "turnover_med": 571981.25
+  },
+  {
+   "ticker": "WKOL",
+   "turnover_med": 2612324.3899999997
+  }
+ ],
+ "stale": [
+  {
+   "ticker": "ACRO",
+   "last_date": "2026-12-02",
+   "sessions_behind": 4
+  },
+  {
+   "ticker": "BIDI",
+   "last_date": "2026-07-20",
+   "sessions_behind": 98
+  },
+  {
+   "ticker": "EITP",
+   "last_date": "2026-12-02",
+   "sessions_behind": 4
+  },
+  {
+   "ticker": "EPPK",
+   "last_date": "2026-09-09",
+   "sessions_behind": 63
+  },
+  {
+   "ticker": "GPPL",
+   "last_date": "2026-11-15",
+   "sessions_behind": 17
+  },
+  {
+   "ticker": "ICLE",
+   "last_date": "2026-10-27",
+   "sessions_behind": 30
+  },
+  {
+   "ticker": "MISR",
+   "last_date": "2026-09-03",
+   "sessions_behind": 67
+  },
+  {
+   "ticker": "NCGC",
+   "last_date": "2026-11-25",
+   "sessions_behind": 9
+  },
+  {
+   "ticker": "NDRL",
+   "last_date": "2026-10-07",
+   "sessions_behind": 43
+  },
+  {
+   "ticker": "RTVC",
+   "last_date": "2026-11-11",
+   "sessions_behind": 19
+  },
+  {
+   "ticker": "SMPP",
+   "last_date": "2026-11-25",
+   "sessions_behind": 9
+  },
+  {
+   "ticker": "SNFI",
+   "last_date": "2026-12-02",
+   "sessions_behind": 4
+  },
+  {
+   "ticker": "SPHT",
+   "last_date": "2026-11-02",
+   "sessions_behind": 26
+  }
+ ],
+ "not_a_stop": [
+  {
+   "ticker": "AALR",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "ABUK",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ABUK",
+   "timeframe": "W",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "ACAMD",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ACAP",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ACRO",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ACRO",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ACTF",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ACTF",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ACTF",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ADCI",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "ADPC",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ADPC",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ADPC",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ADRI",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "AFDI",
+   "timeframe": "D",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "AIDC",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "AIFI",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "AIHC",
+   "timeframe": "W",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "AIHC",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "AJWA",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "AJWA",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ALCN",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "AMIA",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "AMIA",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "AMIA",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "AMII",
+   "timeframe": "D",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "AMOC",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "AMOC",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "AMPI",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "APPC",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "APPC",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "APPC",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "APSW",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ARAB",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "AREH",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ASCM",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ASPI",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ASPI",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ATLC",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ATQA",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "BIDI",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "BIDI",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "BIGP",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "BINV",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "BIOC",
+   "timeframe": "W",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "BIOC",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "BTFH",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "BTFH",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "CAED",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "CANA",
+   "timeframe": "W",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "CCAP",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "CCRS",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "CEFM",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "CERA",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "CERA",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "CFGH",
+   "timeframe": "D",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "CFGH",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "CICH",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "CICH",
+   "timeframe": "W",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "CICH",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "CIEB",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "CIEB",
+   "timeframe": "Y",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "CLHO",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "CLHO",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "COPR",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "COPR",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "COPR",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "COPR",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "COSG",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "COSG",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "CPCI",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "CPCI",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "CRST",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "CRST",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "CRST",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "CRST",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "DAPH",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "DCRC",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "DGTZ",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "DIFC",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "DIFC",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "DSCW",
+   "timeframe": "D",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "DSCW",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "DTPP",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "EALR",
+   "timeframe": "Q",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "EASB",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "EASB",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "EBSC",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "EBSC",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ECAP",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ECAP",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ECAP",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ECAP",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "EDFM",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "EDFM",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "EEII",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "EEII",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "EFIC",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "EFID",
+   "timeframe": "D",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "EFID",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "EFIH",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "EGAS",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "EGCH",
+   "timeframe": "D",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "EGREF",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "EGSA",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "EGTS",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "EHDR",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "EITP",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "EITP",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "EITP",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ELEC",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ELKA",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ELKA",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ELNA",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ELSH",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ELSH",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ELWA",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "ELWA",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "EMFD",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ENGC",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "EOSB",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "EOSB",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "EPCO",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "EPCO",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "EPPK",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "EPPK",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "EPPK",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ESAC",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ESRS",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ETEL",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ETEL",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ETRS",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "EXPA",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "FAIT",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "FAITA",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "FAITA",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "FAITA",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "FAITA",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "FCMD",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "FERC",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "FTNS",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "FTNS",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "FTNS",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "FWRY",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "GBCO",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "GBCO",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "GBCO",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "GBCO",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "GDWA",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "GDWA",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "GGCC",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "GIHD",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "GIHD",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "GMCI",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "GPPL",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "GPPL",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "GPPL",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "GRCA",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "GSSC",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "GSSC",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "GTEX",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "GTHE",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "GTHE",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "GTHE",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "GTWL",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "GTWL",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "GTWL",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "HBCO",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "HCFI",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "HCFI",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "HCFI",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "HCFI",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "HDBK",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "HELI",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "HRHO",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "HRHO",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ICFC",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ICLE",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "IDRE",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "IFAP",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "IFAP",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "INEG",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "INFI",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "IRAX",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "IRON",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "IRON",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "ISMA",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ISMA",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ISMQ",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "ISPH",
+   "timeframe": "D",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "ISPH",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "JUFO",
+   "timeframe": "D",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "KABO",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "KABO",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "KRDI",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "KWIN",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "KZPC",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "KZPC",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "LCSW",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "LCSW",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "LCSW",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "LUTS",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MAAL",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MASR",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MASR",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MBEG",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MBEG",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MBSC",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "MBSC",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MCQE",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "MCQE",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MENA",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MEPA",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MEPA",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MFPC",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MFPC",
+   "timeframe": "W",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "MFPC",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MFSC",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MHOT",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MICH",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MILS",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "MILS",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MISR",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MISR",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MKIT",
+   "timeframe": "D",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "MKIT",
+   "timeframe": "Q",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "MMAT",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MMAT",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MMAT",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MOIN",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MOIN",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "MOIN",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MOSC",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "MOSC",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MPCI",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "MPCI",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MPCI",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MPCO",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MPCO",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MPRC",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "MTIE",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "NAHO",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "NAHO",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "NARE",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "NARE",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "NBKE",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "NBKE",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "NCCW",
+   "timeframe": "D",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "NCCW",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "NCCW",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "NCGC",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "NCGC",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "NCGC",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "NCGC",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "NDRL",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "NDRL",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "NDRL",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "NDRL",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "NDRL",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "NEDA",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "NEDA",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "NIPH",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "OCDI",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "OCDI",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "OCDI",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "OFH",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "OIH",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "OLFI",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "OLFI",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ORAS",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ORAS",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ORHD",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ORHD",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "ORWE",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "PACH",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "PACH",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "PHAR",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "PHDC",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "PHDC",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "PHGC",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "POUL",
+   "timeframe": "W",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "POUL",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "POUL",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "PRCL",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "PRCL",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "PRDC",
+   "timeframe": "W",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "PRMH",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "PRMH",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "RAKT",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "RAKT",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "RAKT",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "RAKT",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "RAYA",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "RKAZ",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "RMDA",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "RMDA",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "ROTO",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ROTO",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "RREI",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "RREI",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "RREI",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "RTVC",
+   "timeframe": "D",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "RTVC",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "RTVC",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "RUBX",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SCEM",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "SCEM",
+   "timeframe": "Q",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "SCFM",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "SCTS",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SCTS",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SDTI",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SEIG",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "SEIG",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SEIG",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SIPC",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "SKPC",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SKPC",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SKPC",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SKPC",
+   "timeframe": "Q",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "SMFR",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "SMFR",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SMPP",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SMPP",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SMPP",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SNFC",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SNFC",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SNFI",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SNFI",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SNFI",
+   "timeframe": "Q",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "SPHT",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SPHT",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SPHT",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SPHT",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SPHT",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SPIN",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "SPIN",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SUCE",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SUGR",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SUGR",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SVCE",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SVCE",
+   "timeframe": "Q",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "SVCE",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "SWDY",
+   "timeframe": "W",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "TAQA",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "TAQA",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "TMGH",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "TORA",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "TRTO",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "UASG",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "UASG",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "UBEE",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "UBEE",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "UBEE",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "UEFM",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "UEGC",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "UEGC",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "UNIT",
+   "timeframe": "W",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "UPMS",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "UPMS",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "UPMS",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "UTOP",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "VERT",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "VERT",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "VLMR",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "VLMRA",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "WATP",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "WATP",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "WATP",
+   "timeframe": "M",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "WCDF",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "WCDF",
+   "timeframe": "Y",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "WKOL",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "WKOL",
+   "timeframe": "Q",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ZEOT",
+   "timeframe": "W",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ZMID",
+   "timeframe": "D",
+   "kind": "repainting"
+  },
+  {
+   "ticker": "ZMID",
+   "timeframe": "M",
+   "kind": "provisional"
+  },
+  {
+   "ticker": "ZMID",
+   "timeframe": "Y",
+   "kind": "repainting"
+  }
+ ],
+ "spans_break": [
+  {
+   "ticker": "AIHC",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2025-08-11، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "AIHC",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2025-08-11، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "ALEX",
+   "timeframe": "M",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-09-09، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "ALEX",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2023-10-30، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "ALEX",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2023-02-27، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "AMII",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2021-09-13، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "AMII",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2021-09-13، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "AMPI",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2023-09-25، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "APPC",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2024-10-30، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "APPC",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2025-07-28، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "ASPI",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2021-10-11، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "BIGP",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2021-11-23، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "BINV",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2023-05-29، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "BINV",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2023-05-29، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "COPR",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2022-11-10، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "COSG",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2022-11-10، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "CRST",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2020-07-05، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "DCRC",
+   "timeframe": "D",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-10-14، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "DCRC",
+   "timeframe": "W",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-10-19، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "DCRC",
+   "timeframe": "M",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2024-05-01، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "DCRC",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2023-12-06، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "DCRC",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2023-12-06، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "DIFC",
+   "timeframe": "D",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-10-28، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "DIFC",
+   "timeframe": "W",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-10-28، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "DIFC",
+   "timeframe": "M",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2024-11-04، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "DIFC",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2023-06-07، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "DIFC",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2025-03-03، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "EITP",
+   "timeframe": "M",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-03-18، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "EITP",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2023-07-10، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "EITP",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2022-05-23، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "ENGC",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2021-06-17، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "ENGC",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2021-06-17، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "ESAC",
+   "timeframe": "M",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-05-18، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "ESAC",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2023-10-18، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "ESAC",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2023-05-22، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "ESRS",
+   "timeframe": "M",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-06-08، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "ESRS",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-06-08، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "ESRS",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-06-08، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "FERC",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2025-09-10، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "FERC",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2025-09-10، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "FNAR",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2023-09-14، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "FNAR",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2023-09-14، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "GTHE",
+   "timeframe": "D",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-11-04، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "GTHE",
+   "timeframe": "W",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-11-04، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "GTHE",
+   "timeframe": "M",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-11-04، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "GTHE",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2024-09-09، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "GTHE",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-11-04، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "HCFI",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2016-12-12، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "IEEC",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2021-12-27، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "IRAX",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2024-11-04، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "IRAX",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2024-01-15، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "ISMA",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2021-09-07، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "ISMA",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2021-09-07، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "LUTS",
+   "timeframe": "W",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-08-30، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "LUTS",
+   "timeframe": "M",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-08-30، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "MBEG",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2023-10-26، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "MBEG",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2023-10-26، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "MKIT",
+   "timeframe": "D",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-08-17، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "MKIT",
+   "timeframe": "W",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-08-17، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "MKIT",
+   "timeframe": "M",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-08-17، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "MKIT",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-08-17، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "MKIT",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-08-17، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "MOIN",
+   "timeframe": "M",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2023-10-08، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "MOIN",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2023-10-08، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "MOIN",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2023-10-08، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "NBKE",
+   "timeframe": "M",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2025-12-01، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "NBKE",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2024-01-29، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "NBKE",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2022-10-03، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "NCGC",
+   "timeframe": "M",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2025-10-06، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "NCGC",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2024-10-23، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "NCGC",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2022-04-18، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "OCPH",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2017-03-09، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "ODIN",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2021-12-05، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "PACH",
+   "timeframe": "M",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2025-06-25، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "PACH",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2024-02-07، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "PACH",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2024-02-07، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "SMPP",
+   "timeframe": "D",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-05-25، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "SMPP",
+   "timeframe": "W",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-05-25، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "SMPP",
+   "timeframe": "M",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-05-25، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "SMPP",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2023-10-30، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "SMPP",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2023-01-04، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "SNFI",
+   "timeframe": "M",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2023-10-30، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "SNFI",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2014-04-09، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "SNFI",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2022-12-26، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "SUCE",
+   "timeframe": "D",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-10-28، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "SUCE",
+   "timeframe": "W",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-09-09، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "SUCE",
+   "timeframe": "M",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2024-11-25، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "SUCE",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2022-10-17، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "SUCE",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2021-08-04، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "TORA",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2021-03-29، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "UASG",
+   "timeframe": "D",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-10-28، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "UASG",
+   "timeframe": "W",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-10-28، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "UASG",
+   "timeframe": "M",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-10-28، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "UASG",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-10-28، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "UASG",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-10-28، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "UTOP",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2022-06-07، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "UTOP",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2020-04-15، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "VERT",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2023-09-14، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "VERT",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2023-09-14، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "WATP",
+   "timeframe": "D",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-11-04، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "WATP",
+   "timeframe": "W",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2026-11-04، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "WATP",
+   "timeframe": "M",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2025-06-16، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "WATP",
+   "timeframe": "Q",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2024-04-01، فبيقيس تعديل إداري مش حركة سوق"
+  },
+  {
+   "ticker": "WATP",
+   "timeframe": "Y",
+   "reason_ar": "العد بيعدي فوق قفزة سعرية مالهاش تفسير يوم 2019-10-15، فبيقيس تعديل إداري مش حركة سوق"
+  }
+ ],
+ "no_invalidation": [
+  {
+   "ticker": "ACAMD",
+   "timeframe": "Y"
+  },
+  {
+   "ticker": "ACAP",
+   "timeframe": "Q"
+  },
+  {
+   "ticker": "AREH",
+   "timeframe": "Y"
+  },
+  {
+   "ticker": "BIOC",
+   "timeframe": "Q"
+  },
+  {
+   "ticker": "BIOC",
+   "timeframe": "Y"
+  },
+  {
+   "ticker": "CCRS",
+   "timeframe": "Q"
+  },
+  {
+   "ticker": "CEFM",
+   "timeframe": "Q"
+  },
+  {
+   "ticker": "DEIN",
+   "timeframe": "D"
+  },
+  {
+   "ticker": "DEIN",
+   "timeframe": "W"
+  },
+  {
+   "ticker": "DEIN",
+   "timeframe": "M"
+  },
+  {
+   "ticker": "EFIH",
+   "timeframe": "Y"
+  },
+  {
+   "ticker": "EGREF",
+   "timeframe": "Y"
+  },
+  {
+   "ticker": "ELNA",
+   "timeframe": "D"
+  },
+  {
+   "ticker": "ELNA",
+   "timeframe": "Y"
+  },
+  {
+   "ticker": "FCMD",
+   "timeframe": "Q"
+  },
+  {
+   "ticker": "FCMD",
+   "timeframe": "Y"
+  },
+  {
+   "ticker": "FIRE",
+   "timeframe": "Y"
+  },
+  {
+   "ticker": "FTNS",
+   "timeframe": "Q"
+  },
+  {
+   "ticker": "FWRY",
+   "timeframe": "Y"
+  },
+  {
+   "ticker": "GDWA",
+   "timeframe": "Y"
+  },
+  {
+   "ticker": "GPIM",
+   "timeframe": "Q"
+  },
+  {
+   "ticker": "GPIM",
+   "timeframe": "Y"
+  },
+  {
+   "ticker": "GTEX",
+   "timeframe": "Q"
+  },
+  {
+   "ticker": "ICLE",
+   "timeframe": "D"
+  },
+  {
+   "ticker": "ICLE",
+   "timeframe": "W"
+  },
+  {
+   "ticker": "ICLE",
+   "timeframe": "M"
+  },
+  {
+   "ticker": "IDRE",
+   "timeframe": "Y"
+  },
+  {
+   "ticker": "IRAX",
+   "timeframe": "D"
+  },
+  {
+   "ticker": "IRAX",
+   "timeframe": "W"
+  },
+  {
+   "ticker": "ISMQ",
+   "timeframe": "Y"
+  },
+  {
+   "ticker": "LUTS",
+   "timeframe": "Q"
+  },
+  {
+   "ticker": "OFH",
+   "timeframe": "Y"
+  },
+  {
+   "ticker": "PRDC",
+   "timeframe": "Y"
+  },
+  {
+   "ticker": "ROTO",
+   "timeframe": "Y"
+  },
+  {
+   "ticker": "SAIB",
+   "timeframe": "D"
+  },
+  {
+   "ticker": "SAIB",
+   "timeframe": "W"
+  },
+  {
+   "ticker": "SAIB",
+   "timeframe": "M"
+  },
+  {
+   "ticker": "SAIB",
+   "timeframe": "Y"
+  },
+  {
+   "ticker": "TALM",
+   "timeframe": "Y"
+  },
+  {
+   "ticker": "TANM",
+   "timeframe": "Y"
+  },
+  {
+   "ticker": "TAQA",
+   "timeframe": "Q"
+  }
+ ]
+}

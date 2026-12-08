@@ -1,0 +1,882 @@
+{
+ "edition": "2026-12-08",
+ "basis_id": "9582fc12a37e",
+ "date": "2026-12-08",
+ "window": 60,
+ "market": {
+  "n_stocks": 234,
+  "market_median_ret": -0.0071,
+  "n_event_sectors": 0,
+  "n_sectors": 19,
+  "verdict": "quiet",
+  "verdict_ar": "السوق هادي، ومفيش قطاع عامل حركة لوحده"
+ },
+ "thresholds": {
+  "event_ret": 0.03,
+  "breadth_min": 0.6,
+  "strong_move": 0.05,
+  "cluster_n": 3,
+  "index_event_ret": 0.025,
+  "index_min_strong": 2,
+  "limit_warn": 0.095,
+  "broad_frac": 0.4,
+  "broad_mkt_ret": 0.02,
+  "conc_mkt_ret": 0.015
+ },
+ "event_sectors": [],
+ "sectors": [
+  {
+   "sector": "Basic Resources",
+   "n": 14,
+   "median_ret": -0.021,
+   "breadth": 0.57,
+   "direction": -1,
+   "median_vol_z": -0.61,
+   "n_at_limit": 0,
+   "strong_net": 0,
+   "index_ret": -0.0227,
+   "event": false,
+   "event_trigger": [],
+   "event_score": 1.3,
+   "top_movers": [
+    {
+     "t": "ABUK",
+     "ret": -0.0364,
+     "vol_z": 1.2,
+     "name_ar": "ابوقير للاسمدة"
+    },
+    {
+     "t": "FERC",
+     "ret": -0.0343,
+     "vol_z": -0.4,
+     "name_ar": "فيركيم"
+    },
+    {
+     "t": "ASCM",
+     "ret": -0.0309,
+     "vol_z": 0.1,
+     "name_ar": "اسيك للتعدين"
+    },
+    {
+     "t": "EGCH",
+     "ret": -0.0246,
+     "vol_z": -0.8,
+     "name_ar": "كيما"
+    },
+    {
+     "t": "KZPC",
+     "ret": -0.0229,
+     "vol_z": -0.4,
+     "name_ar": "كفر الزيات للمبيدات والكيماويات"
+    }
+   ],
+   "sector_en": "Basic Resources",
+   "sector_ar": "موارد أساسية"
+  },
+  {
+   "sector": "Textile & Durables",
+   "n": 9,
+   "median_ret": -0.0176,
+   "breadth": 0.33,
+   "direction": -1,
+   "median_vol_z": -0.64,
+   "n_at_limit": 1,
+   "strong_net": -1,
+   "index_ret": -0.0233,
+   "event": false,
+   "event_trigger": [],
+   "event_score": 0.78,
+   "top_movers": [
+    {
+     "t": "GTWL",
+     "ret": -0.1002,
+     "vol_z": -0.6,
+     "name_ar": "جولدن تكس"
+    },
+    {
+     "t": "KABO",
+     "ret": -0.0407,
+     "vol_z": -0.2,
+     "name_ar": "كابو"
+    },
+    {
+     "t": "DSCW",
+     "ret": -0.028,
+     "vol_z": 0.8,
+     "name_ar": "دايس"
+    },
+    {
+     "t": "SPIN",
+     "ret": -0.0187,
+     "vol_z": -1.3,
+     "name_ar": "سبينالكس"
+    },
+    {
+     "t": "ACGC",
+     "ret": -0.0176,
+     "vol_z": -0.5,
+     "name_ar": "العربية لحليج الأقطان"
+    }
+   ],
+   "sector_en": "Textile & Durables",
+   "sector_ar": "منسوجات و سلع معمرة"
+  },
+  {
+   "sector": "Building Materials",
+   "n": 11,
+   "median_ret": -0.0176,
+   "breadth": 0.36,
+   "direction": -1,
+   "median_vol_z": -0.85,
+   "n_at_limit": 0,
+   "strong_net": 0,
+   "index_ret": -0.0154,
+   "event": false,
+   "event_trigger": [],
+   "event_score": 0.64,
+   "top_movers": [
+    {
+     "t": "AMII",
+     "ret": 0.0389,
+     "vol_z": 0.9,
+     "name_ar": "العربية للصناعات المعدنية"
+    },
+    {
+     "t": "PRCL",
+     "ret": -0.0303,
+     "vol_z": 0.1,
+     "name_ar": "شينى"
+    },
+    {
+     "t": "RUBX",
+     "ret": -0.0267,
+     "vol_z": -0.8,
+     "name_ar": "روبكس"
+    },
+    {
+     "t": "ARCC",
+     "ret": -0.0212,
+     "vol_z": 0.2,
+     "name_ar": "العربية للأسمنت"
+    },
+    {
+     "t": "SVCE",
+     "ret": -0.0211,
+     "vol_z": -1.1,
+     "name_ar": "جنوب الوادى للاسمنت"
+    }
+   ],
+   "sector_en": "Building Materials",
+   "sector_ar": "مواد البناء"
+  },
+  {
+   "sector": "Health Care & Pharmaceuticals",
+   "n": 20,
+   "median_ret": -0.0099,
+   "breadth": 0.3,
+   "direction": -1,
+   "median_vol_z": -0.58,
+   "n_at_limit": 0,
+   "strong_net": 0,
+   "index_ret": -0.0159,
+   "event": false,
+   "event_trigger": [],
+   "event_score": 0.48,
+   "top_movers": [
+    {
+     "t": "BIOC",
+     "ret": -0.0406,
+     "vol_z": -0.6,
+     "name_ar": "جلاكسو سميثكلاين"
+    },
+    {
+     "t": "NINH",
+     "ret": -0.0398,
+     "vol_z": 0.8,
+     "name_ar": "مستشفى النزهة"
+    },
+    {
+     "t": "NIPH",
+     "ret": -0.0326,
+     "vol_z": -0.6,
+     "name_ar": "النيل للادوية"
+    },
+    {
+     "t": "AMES",
+     "ret": -0.0273,
+     "vol_z": -0.2,
+     "name_ar": "المركز الطبي الجديد - الإسكندرية"
+    },
+    {
+     "t": "CLHO",
+     "ret": -0.0229,
+     "vol_z": 0.2,
+     "name_ar": "مستشفي كليوباترا"
+    }
+   ],
+   "sector_en": "Health Care & Pharmaceuticals",
+   "sector_ar": "رعاية صحية و ادوية"
+  },
+  {
+   "sector": "Energy & Support Services",
+   "n": 2,
+   "median_ret": -0.008,
+   "breadth": 0.5,
+   "direction": 1,
+   "median_vol_z": -0.33,
+   "n_at_limit": 0,
+   "strong_net": 0,
+   "index_ret": -0.0058,
+   "event": false,
+   "event_trigger": [],
+   "event_score": 0.4,
+   "top_movers": [
+    {
+     "t": "AMOC",
+     "ret": -0.0401,
+     "vol_z": -0.0,
+     "name_ar": "الاسكندرية للزيوت المعدنية"
+    },
+    {
+     "t": "MOIL",
+     "ret": 0.0241,
+     "vol_z": -0.6,
+     "name_ar": "ماريديف"
+    }
+   ],
+   "sector_en": "Energy & Support Services",
+   "sector_ar": "طاقة وخدمات مساندة"
+  },
+  {
+   "sector": "Industrial Goods , Services and Automobiles",
+   "n": 7,
+   "median_ret": -0.0131,
+   "breadth": 0.29,
+   "direction": -1,
+   "median_vol_z": -0.6,
+   "n_at_limit": 0,
+   "strong_net": 0,
+   "index_ret": -0.013,
+   "event": false,
+   "event_trigger": [],
+   "event_score": 0.37,
+   "top_movers": [
+    {
+     "t": "DTPP",
+     "ret": -0.0456,
+     "vol_z": -0.6,
+     "name_ar": "دلتا للطباعة والتغليف"
+    },
+    {
+     "t": "ELEC",
+     "ret": -0.0252,
+     "vol_z": -0.7,
+     "name_ar": "الكابلات الكهربائية المصرية"
+    },
+    {
+     "t": "MBEG",
+     "ret": 0.02,
+     "vol_z": 11.9,
+     "name_ar": "ام بي"
+    },
+    {
+     "t": "GBCO",
+     "ret": -0.0139,
+     "vol_z": -0.3,
+     "name_ar": "جى بى كوربوريشن"
+    },
+    {
+     "t": "GDWA",
+     "ret": -0.0131,
+     "vol_z": -1.1,
+     "name_ar": "جدوى للتنمية الصناعية"
+    }
+   ],
+   "sector_en": "Industrial Goods , Services and Automobiles",
+   "sector_ar": "خدمات و منتجات صناعية وسيارات"
+  },
+  {
+   "sector": "Non-bank financial services",
+   "n": 34,
+   "median_ret": -0.0076,
+   "breadth": 0.24,
+   "direction": -1,
+   "median_vol_z": -0.42,
+   "n_at_limit": 0,
+   "strong_net": 2,
+   "index_ret": -0.0143,
+   "event": false,
+   "event_trigger": [],
+   "event_score": 0.34,
+   "top_movers": [
+    {
+     "t": "ATLC",
+     "ret": 0.0667,
+     "vol_z": 3.7,
+     "name_ar": "ايه تي ليس"
+    },
+    {
+     "t": "EBSC",
+     "ret": 0.0645,
+     "vol_z": 1.2,
+     "name_ar": "أصول للوساطة"
+    },
+    {
+     "t": "EGREF",
+     "ret": 0.0325,
+     "vol_z": -0.4,
+     "name_ar": "وثائق شركة صندوق استثمار المصريين للاستثمار العقارى"
+    },
+    {
+     "t": "AIDC",
+     "ret": -0.0296,
+     "vol_z": -0.1,
+     "name_ar": "ارابيا للاستثمار والتنمية"
+    },
+    {
+     "t": "GRCA",
+     "ret": -0.0287,
+     "vol_z": -0.7,
+     "name_ar": "جراند انفستمنت القابضة للاستثمارات المالية"
+    }
+   ],
+   "sector_en": "Non-bank financial services",
+   "sector_ar": "خدمات مالية غير مصرفية"
+  },
+  {
+   "sector": "Food, Beverages and Tobacco",
+   "n": 29,
+   "median_ret": -0.0005,
+   "breadth": 0.14,
+   "direction": -1,
+   "median_vol_z": -0.48,
+   "n_at_limit": 0,
+   "strong_net": 0,
+   "index_ret": 0.0141,
+   "event": false,
+   "event_trigger": [],
+   "event_score": 0.19,
+   "top_movers": [
+    {
+     "t": "SCFM",
+     "ret": -0.0491,
+     "vol_z": 1.2,
+     "name_ar": "مطاحن جنوب القاهرة والجيزة"
+    },
+    {
+     "t": "MILS",
+     "ret": -0.0354,
+     "vol_z": -0.8,
+     "name_ar": "مطاحن شمال القاهرة"
+    },
+    {
+     "t": "LUTS",
+     "ret": -0.0318,
+     "vol_z": -0.1,
+     "name_ar": "لوتس للتنمية والاستثمار الزراعى"
+    },
+    {
+     "t": "EFID",
+     "ret": 0.0293,
+     "vol_z": -0.8,
+     "name_ar": "ايديتا"
+    },
+    {
+     "t": "EAST",
+     "ret": 0.026,
+     "vol_z": -0.3,
+     "name_ar": "ايسترن كومباني"
+    }
+   ],
+   "sector_en": "Food, Beverages and Tobacco",
+   "sector_ar": "أغذية و مشروبات و تبغ"
+  },
+  {
+   "sector": "Trade & Distributors",
+   "n": 7,
+   "median_ret": -0.0106,
+   "breadth": 0.14,
+   "direction": -1,
+   "median_vol_z": -0.12,
+   "n_at_limit": 0,
+   "strong_net": 0,
+   "index_ret": -0.01,
+   "event": false,
+   "event_trigger": [],
+   "event_score": 0.15,
+   "top_movers": [
+    {
+     "t": "SMFR",
+     "ret": -0.0217,
+     "vol_z": 1.3,
+     "name_ar": "ايجيفرت"
+    },
+    {
+     "t": "MTIE",
+     "ret": -0.0136,
+     "vol_z": -0.4,
+     "name_ar": "ام.ام جروب"
+    },
+    {
+     "t": "ICFC",
+     "ret": -0.011,
+     "vol_z": -0.1,
+     "name_ar": "الدولية للأسمدة"
+    },
+    {
+     "t": "MFSC",
+     "ret": -0.0106,
+     "vol_z": -0.8,
+     "name_ar": "مصر للأسواق الحرة"
+    },
+    {
+     "t": "IFAP",
+     "ret": -0.0093,
+     "vol_z": -0.0,
+     "name_ar": "الدولية للمحاصيل الزراعية"
+    }
+   ],
+   "sector_en": "Trade & Distributors",
+   "sector_ar": "تجارة و موزعون"
+  },
+  {
+   "sector": "Contracting & Construction Engineering",
+   "n": 12,
+   "median_ret": -0.0043,
+   "breadth": 0.25,
+   "direction": -1,
+   "median_vol_z": -0.46,
+   "n_at_limit": 0,
+   "strong_net": 0,
+   "index_ret": -0.0017,
+   "event": false,
+   "event_trigger": [],
+   "event_score": 0.11,
+   "top_movers": [
+    {
+     "t": "COPR",
+     "ret": -0.0597,
+     "vol_z": 1.5,
+     "name_ar": "كوبر"
+    },
+    {
+     "t": "NCCW",
+     "ret": 0.0585,
+     "vol_z": 4.4,
+     "name_ar": "النصر للأعمال المدنية"
+    },
+    {
+     "t": "KORA",
+     "ret": -0.038,
+     "vol_z": -0.9,
+     "name_ar": "قرة لمشروعات الطاقة والاستثمار"
+    },
+    {
+     "t": "IEEC",
+     "ret": -0.0362,
+     "vol_z": -0.5,
+     "name_ar": "المشروعات الصناعية والهندسية"
+    },
+    {
+     "t": "GGCC",
+     "ret": -0.0116,
+     "vol_z": -0.7,
+     "name_ar": "الجيزة العامة للمقاولات"
+    }
+   ],
+   "sector_en": "Contracting & Construction Engineering",
+   "sector_ar": "مقاولات و إنشاءات هندسية"
+  },
+  {
+   "sector": "Real Estate",
+   "n": 33,
+   "median_ret": -0.007,
+   "breadth": 0.15,
+   "direction": -1,
+   "median_vol_z": -0.41,
+   "n_at_limit": 0,
+   "strong_net": 1,
+   "index_ret": 0.0012,
+   "event": false,
+   "event_trigger": [],
+   "event_score": 0.11,
+   "top_movers": [
+    {
+     "t": "CCRS",
+     "ret": 0.0727,
+     "vol_z": 3.2,
+     "name_ar": "الخليجية الكندية للاستثمار العقاري العربي"
+    },
+    {
+     "t": "AMER",
+     "ret": -0.0333,
+     "vol_z": 0.1,
+     "name_ar": "عامر جروب"
+    },
+    {
+     "t": "NARE",
+     "ret": -0.0281,
+     "vol_z": -0.5,
+     "name_ar": "مجموعة النعيم العقارية القابضة"
+    },
+    {
+     "t": "MENA",
+     "ret": -0.0254,
+     "vol_z": -0.5,
+     "name_ar": "مينا للاستثمار السياحي"
+    },
+    {
+     "t": "GIHD",
+     "ret": -0.0247,
+     "vol_z": -1.0,
+     "name_ar": "الغربية الاسلامية للتنمية العمرانية"
+    }
+   ],
+   "sector_en": "Real Estate",
+   "sector_ar": "عقارات"
+  },
+  {
+   "sector": "Education Services",
+   "n": 5,
+   "median_ret": -0.0005,
+   "breadth": 0.2,
+   "direction": 1,
+   "median_vol_z": -0.43,
+   "n_at_limit": 0,
+   "strong_net": 0,
+   "index_ret": 0.005,
+   "event": false,
+   "event_trigger": [],
+   "event_score": 0.1,
+   "top_movers": [
+    {
+     "t": "SCTS",
+     "ret": 0.0324,
+     "vol_z": 1.4,
+     "name_ar": "قناة السويس لتوطين التكنولوجيا"
+    },
+    {
+     "t": "CIRA",
+     "ret": -0.0209,
+     "vol_z": -0.6,
+     "name_ar": "القاهرة للإستثمار والتنمية العقارية"
+    },
+    {
+     "t": "MOED",
+     "ret": -0.0194,
+     "vol_z": -0.4,
+     "name_ar": "المصرية لنظم التعليم الحديثة"
+    },
+    {
+     "t": "TALM",
+     "ret": 0.0015,
+     "vol_z": -0.6,
+     "name_ar": "تعليم لخدمات الإدارة"
+    },
+    {
+     "t": "CAED",
+     "ret": -0.0005,
+     "vol_z": -0.0,
+     "name_ar": "القاهرة للخدمات التعليمية"
+    }
+   ],
+   "sector_en": "Education Services",
+   "sector_ar": "خدمات تعليمية"
+  },
+  {
+   "sector": "Paper & Packaging",
+   "n": 3,
+   "median_ret": -0.003,
+   "breadth": 0.33,
+   "direction": 1,
+   "median_vol_z": -0.68,
+   "n_at_limit": 0,
+   "strong_net": 0,
+   "index_ret": null,
+   "event": false,
+   "event_trigger": [],
+   "event_score": 0.1,
+   "top_movers": [
+    {
+     "t": "RAKT",
+     "ret": 0.0498,
+     "vol_z": 1.6,
+     "name_ar": "راكتا"
+    },
+    {
+     "t": "NAPR",
+     "ret": -0.0158,
+     "vol_z": -0.7,
+     "name_ar": "الوطنية للطباعة"
+    },
+    {
+     "t": "UNIP",
+     "ret": -0.003,
+     "vol_z": -1.7,
+     "name_ar": "يونيفرسال"
+    }
+   ],
+   "sector_en": "Paper & Packaging",
+   "sector_ar": "ورق ومواد تعبئة و تغليف"
+  },
+  {
+   "sector": "IT , Media & Communication Services",
+   "n": 8,
+   "median_ret": -0.0064,
+   "breadth": 0.12,
+   "direction": -1,
+   "median_vol_z": -0.78,
+   "n_at_limit": 0,
+   "strong_net": 0,
+   "index_ret": 0.0015,
+   "event": false,
+   "event_trigger": [],
+   "event_score": 0.08,
+   "top_movers": [
+    {
+     "t": "DGTZ",
+     "ret": -0.0209,
+     "vol_z": -0.4,
+     "name_ar": "ديجيتايز"
+    },
+    {
+     "t": "RACC",
+     "ret": -0.0171,
+     "vol_z": -1.1,
+     "name_ar": "راية لخدمات مراكز الاتصالات"
+    },
+    {
+     "t": "ETEL",
+     "ret": 0.0154,
+     "vol_z": -0.2,
+     "name_ar": "المصرية للاتصالات"
+    },
+    {
+     "t": "FWRY",
+     "ret": -0.0108,
+     "vol_z": -0.9,
+     "name_ar": "فوري"
+    },
+    {
+     "t": "MPRC",
+     "ret": -0.0064,
+     "vol_z": -0.7,
+     "name_ar": "مدينة الانتاج الاعلامى"
+    }
+   ],
+   "sector_en": "IT , Media & Communication Services",
+   "sector_ar": "اتصالات و اعلام و تكنولوجيا المعلومات"
+  },
+  {
+   "sector": "Banks",
+   "n": 14,
+   "median_ret": -0.0004,
+   "breadth": 0.07,
+   "direction": 1,
+   "median_vol_z": -0.53,
+   "n_at_limit": 0,
+   "strong_net": 0,
+   "index_ret": -0.0059,
+   "event": false,
+   "event_trigger": [],
+   "event_score": 0.04,
+   "top_movers": [
+    {
+     "t": "SAUD",
+     "ret": 0.0412,
+     "vol_z": 2.3,
+     "name_ar": "بنك البركة"
+    },
+    {
+     "t": "HDBK",
+     "ret": -0.0142,
+     "vol_z": -0.3,
+     "name_ar": "بنك التعمير والاسكان"
+    },
+    {
+     "t": "CIEB",
+     "ret": 0.0089,
+     "vol_z": 1.4,
+     "name_ar": "بنك كريدي اجريكول مصر"
+    },
+    {
+     "t": "QNBE",
+     "ret": -0.0072,
+     "vol_z": -0.9,
+     "name_ar": "بنك قطر الوطني"
+    },
+    {
+     "t": "COMI",
+     "ret": -0.0061,
+     "vol_z": -1.1,
+     "name_ar": "البنك التجاري الدولي"
+    }
+   ],
+   "sector_en": "Banks",
+   "sector_ar": "بنوك"
+  },
+  {
+   "sector": "SME",
+   "n": 13,
+   "median_ret": 0.0,
+   "breadth": 0.08,
+   "direction": 1,
+   "median_vol_z": -0.81,
+   "n_at_limit": 0,
+   "strong_net": 0,
+   "index_ret": null,
+   "event": false,
+   "event_trigger": [],
+   "event_score": 0.0,
+   "top_movers": [
+    {
+     "t": "RKAZ",
+     "ret": -0.0493,
+     "vol_z": -0.4,
+     "name_ar": "ركاز القابضة للاستثمارات المالية"
+    },
+    {
+     "t": "HBCO",
+     "ret": 0.0253,
+     "vol_z": -0.8,
+     "name_ar": "هيبكو للاستثمارات التجارية والتنمية العقارية"
+    },
+    {
+     "t": "INEG",
+     "ret": -0.0199,
+     "vol_z": -1.2,
+     "name_ar": "المجموعة المتكاملة للاعمال الهندسية"
+    },
+    {
+     "t": "VERT",
+     "ret": -0.0126,
+     "vol_z": 0.1,
+     "name_ar": "فرتيكا"
+    },
+    {
+     "t": "FTNS",
+     "ret": 0.011,
+     "vol_z": -0.3,
+     "name_ar": "فتنس برايم للاندية الصحية"
+    }
+   ],
+   "sector_en": "SME",
+   "sector_ar": "سوق الشركات الصغيرة و المتوسطة"
+  },
+  {
+   "sector": "Shipping & Transportation Services",
+   "n": 3,
+   "median_ret": 0.0166,
+   "breadth": 0.0,
+   "direction": 1,
+   "median_vol_z": -0.57,
+   "n_at_limit": 0,
+   "strong_net": 0,
+   "index_ret": 0.0155,
+   "event": false,
+   "event_trigger": [],
+   "event_score": 0.0,
+   "top_movers": [
+    {
+     "t": "ALCN",
+     "ret": 0.0174,
+     "vol_z": -0.7,
+     "name_ar": "الاسكندرية لتداول الحاويات"
+    },
+    {
+     "t": "CSAG",
+     "ret": 0.0166,
+     "vol_z": 0.4,
+     "name_ar": "القناة للتوكيلات الملاحية"
+    },
+    {
+     "t": "ETRS",
+     "ret": 0.0127,
+     "vol_z": -0.6,
+     "name_ar": "ايجيترانس"
+    }
+   ],
+   "sector_en": "Shipping & Transportation Services",
+   "sector_ar": "خدمات النقل والشحن"
+  },
+  {
+   "sector": "Utilities",
+   "n": 2,
+   "median_ret": -0.012,
+   "breadth": 0.0,
+   "direction": 1,
+   "median_vol_z": -0.52,
+   "n_at_limit": 0,
+   "strong_net": 0,
+   "index_ret": null,
+   "event": false,
+   "event_trigger": [],
+   "event_score": 0.0,
+   "top_movers": [
+    {
+     "t": "TAQA",
+     "ret": -0.0127,
+     "vol_z": -0.5,
+     "name_ar": "طاقة عربية"
+    },
+    {
+     "t": "EGAS",
+     "ret": -0.0114,
+     "vol_z": -0.6,
+     "name_ar": "غاز مصر"
+    }
+   ],
+   "sector_en": "Utilities",
+   "sector_ar": "مرافق"
+  },
+  {
+   "sector": "Travel & Leisure",
+   "n": 8,
+   "median_ret": 0.0,
+   "breadth": 0.0,
+   "direction": 1,
+   "median_vol_z": -0.35,
+   "n_at_limit": 0,
+   "strong_net": 0,
+   "index_ret": -0.011,
+   "event": false,
+   "event_trigger": [],
+   "event_score": 0.0,
+   "top_movers": [
+    {
+     "t": "EGTS",
+     "ret": -0.0185,
+     "vol_z": -0.7,
+     "name_ar": "المصرية للمنتجعات السياحية"
+    },
+    {
+     "t": "SDTI",
+     "ret": -0.0166,
+     "vol_z": 0.5,
+     "name_ar": "شارم دريمز"
+    },
+    {
+     "t": "ROTO",
+     "ret": 0.009,
+     "vol_z": -0.9,
+     "name_ar": "الرواد"
+    },
+    {
+     "t": "MMAT",
+     "ret": 0.0061,
+     "vol_z": -0.3,
+     "name_ar": "مرسى مرسى علم"
+    },
+    {
+     "t": "MHOT",
+     "ret": -0.0051,
+     "vol_z": -0.4,
+     "name_ar": "مصر للفنادق"
+    }
+   ],
+   "sector_en": "Travel & Leisure",
+   "sector_ar": "سياحة وترفيه"
+  }
+ ],
+ "index_ret_note_ar": "عمود المؤشر فيه حركة مؤشر القطاع نفسه في الجلسة. القطاع اللي مالوش مؤشر بنحكم عليه من حركة أسهمه مع بعض بس"
+}
