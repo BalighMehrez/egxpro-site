@@ -1,0 +1,363 @@
+{
+ "ticker": "KORA",
+ "name_ar": "قرة لمشروعات الطاقة والاستثمار",
+ "name_en": "KORRA",
+ "sector_en": "Contracting & Construction Engineering",
+ "sector_ar": "مقاولات و إنشاءات هندسية",
+ "edition": "2026-12-24",
+ "basis_id": "e81edff47111",
+ "last_close": 1.68,
+ "last_date": "2026-12-24",
+ "sessions_behind": 0,
+ "turnover_med": 49362601.760000005,
+ "liquid": true,
+ "price_breaks": [],
+ "price_break_warning_ar": null,
+ "feed_disagreement_ar": null,
+ "frames": {
+  "D": {
+   "last_close": 1.68,
+   "last_date": "2026-12-24",
+   "posture": "impulse_down_complete",
+   "posture_ar": "النزلة كملت خمس موجات، والمتوقع ارتداد لفوق",
+   "direction": "bullish",
+   "invalidation_kind": "provisional",
+   "invalidation_kind_ar": "⚠️ مش وقف خسارة ثابت: العد هنا خلص، فلو السعر عدى المستوى العد كله هيتعاد من الأول والمستوى هيتنقل بدل ما يتكسر.",
+   "invalidation_is_a_stop": false,
+   "wave_position": 5,
+   "current_wave": "الخمس موجات النازلة خلصت، والارتداد بدأ",
+   "extended_wave": 3,
+   "extension_note_ar": "الموجة 3 ممتدة (حوالي 2.29 مرة قد الموجة الدافعة العادية)، وفي الحالة دي الموجة 1 والموجة 5 غالبا بيبقوا قد بعض",
+   "truncated": true,
+   "truncation_note_ar": "خامسة مبتورة: الموجة 5 ما عدتش نهاية الموجة 3. ده غالبا بييجي بعد موجة تالتة قوية جدا، والمتوقع انعكاس حاد",
+   "channel": null,
+   "wave_equality_ar": "تساوي الموجات: م1≈م5 (نسبة 0.982)",
+   "depth_typical": false,
+   "volume_profile": {
+    "per_wave": {
+     "1": 154567986,
+     "2": 122175109,
+     "3": 237366921,
+     "4": 168341161,
+     "5": 59061373
+    },
+    "flags": {
+     "wave3_highest": true,
+     "wave5_lighter": true,
+     "breakout_volume": false
+    }
+   },
+   "momentum_signal": null,
+   "momentum_note_ar": null,
+   "personality_ar": "الموجة 5: اتساع وزخم يضيقان (تباعد محتمل)",
+   "fib_relationships": [
+    "م5=م1"
+   ],
+   "confluence_zones": [],
+   "fib_time": {
+    "spans_bars": [
+     5,
+     9,
+     15,
+     14,
+     24
+    ],
+    "relationships": [
+     "زمن م3 ≈ 1.618× زمن م2",
+     "زمن م4 ≈ 1.618× زمن م2",
+     "زمن م4 ≈ 1.0× زمن م3",
+     "زمن م5 ≈ 1.618× زمن م3"
+    ],
+    "next_turn": [
+     {
+      "mult": 0.618,
+      "bars_ahead": 15,
+      "date": "2027-01-07"
+     },
+     {
+      "mult": 1.0,
+      "bars_ahead": 24,
+      "date": "2027-01-20"
+     },
+     {
+      "mult": 1.618,
+      "bars_ahead": 39,
+      "date": "2027-02-11"
+     }
+    ]
+   },
+   "degree": "Minute",
+   "degree_ar": "دقيقة (Minute)",
+   "current_wave_degree": "(v) · دقيقة (Minute)",
+   "degree_note_ar": "درجة مُرسّاة بالفريم (D=الدقيقة (Minute)) — دلالية بالمدّة لا حقيقة مطلقة.",
+   "degree_consistent": true,
+   "wave_boundaries": [
+    {
+     "wave": "0",
+     "role_ar": "بداية الموجة 1",
+     "date": "2026-09-14",
+     "price": 4.3098,
+     "kind": "H",
+     "degree_label": "0"
+    },
+    {
+     "wave": "1",
+     "role_ar": "نهاية الموجة 1",
+     "date": "2026-09-21",
+     "price": 3.1488,
+     "kind": "L",
+     "degree_label": "(i)"
+    },
+    {
+     "wave": "2",
+     "role_ar": "نهاية الموجة 2",
+     "date": "2026-10-04",
+     "price": 4.0579,
+     "kind": "H",
+     "degree_label": "(ii)"
+    },
+    {
+     "wave": "3",
+     "role_ar": "نهاية الموجة 3",
+     "date": "2026-10-26",
+     "price": 1.51,
+     "kind": "L",
+     "degree_label": "(iii)"
+    },
+    {
+     "wave": "4",
+     "role_ar": "نهاية الموجة 4",
+     "date": "2026-11-15",
+     "price": 2.26,
+     "kind": "H",
+     "degree_label": "(iv)"
+    },
+    {
+     "wave": "5",
+     "role_ar": "نهاية الموجة 5",
+     "date": "2026-12-17",
+     "price": 1.64,
+     "kind": "L",
+     "degree_label": "(v)"
+    }
+   ],
+   "internal_count": {
+    "degree_source": "finer_timeframe",
+    "waves_checked": 0,
+    "waves_valid": 0,
+    "position_violations": 0,
+    "alternation_ok": true,
+    "substructure_violations": 0,
+    "internal_score": 0.5,
+    "waves": [
+     {
+      "wave": "1",
+      "from": "2026-09-14",
+      "to": "2026-09-21",
+      "expected": "motive",
+      "valid": null,
+      "note_ar": "لا تتوفّر درجة أدنى كافية للتحقق",
+      "degree_label": "i"
+     },
+     {
+      "wave": "2",
+      "from": "2026-09-21",
+      "to": "2026-10-04",
+      "expected": "corrective",
+      "valid": null,
+      "note_ar": "لا تتوفّر درجة أدنى كافية للتحقق",
+      "degree_label": "ii"
+     },
+     {
+      "wave": "3",
+      "from": "2026-10-04",
+      "to": "2026-10-26",
+      "expected": "motive",
+      "valid": null,
+      "note_ar": "لا تتوفّر درجة أدنى كافية للتحقق",
+      "degree_label": "iii"
+     },
+     {
+      "wave": "4",
+      "from": "2026-10-26",
+      "to": "2026-11-15",
+      "expected": "corrective",
+      "valid": null,
+      "note_ar": "لا تتوفّر درجة أدنى كافية للتحقق",
+      "degree_label": "iv"
+     },
+     {
+      "wave": "5",
+      "from": "2026-11-15",
+      "to": "2026-12-17",
+      "expected": "motive",
+      "valid": null,
+      "note_ar": "لا تتوفّر درجة أدنى كافية للتحقق",
+      "degree_label": "v"
+     }
+    ],
+    "note_ar": "لا درجة أدنى كافية للتحقق من التفرّع",
+    "degree": "Minuette",
+    "degree_ar": "الأدقّ (Minuette)",
+    "degree_jumps": 0
+   },
+   "entry_zone": [
+    1.64,
+    1.907
+   ],
+   "targets": [
+    {
+     "label": "هدف الارتداد (0.382)",
+     "price": 2.66
+    },
+    {
+     "label": "هدف الارتداد (0.618)",
+     "price": 3.29
+    }
+   ],
+   "target_note_ar": null,
+   "confidence": 0.65,
+   "confidence_breakdown": {
+    "structural_base": 1.0,
+    "raw_nudge": -0.05,
+    "capped_nudge": -0.05,
+    "cap": 0.2,
+    "raw_final": 0.95,
+    "calibrated": 0.65,
+    "final": 0.65,
+    "calibration": "walk-forward 60m 2021-08→2026-07",
+    "factors": [
+     {
+      "guideline": "wave_equality",
+      "delta": 0.05,
+      "reason_ar": "تساوي موجتين دافعتين (تساوٍ/فيبوناتشي)"
+     },
+     {
+      "guideline": "cross_degree_conflict",
+      "delta": -0.1,
+      "reason_ar": "الاتجاه يتعارض مع الدرجة الأكبر"
+     }
+    ]
+   },
+   "probability": 0.37,
+   "alternates": [
+    {
+     "pattern": "abc",
+     "stage": null,
+     "direction_ar": "ارتداد لفوق (A-B-C) جوه اتجاه هابط",
+     "current_wave": "C (لسه بتتكون)",
+     "confidence": 0.42,
+     "probability": 0.19,
+     "invalidation": 1.73,
+     "entry_zone": [
+      1.697,
+      1.73
+     ],
+     "targets": [
+      1.64,
+      1.51,
+      1.45
+     ],
+     "wave_boundaries": [
+      {
+       "wave": "0",
+       "role_ar": "بداية التصحيح",
+       "date": "2026-10-26",
+       "price": 1.51,
+       "kind": "L"
+      },
+      {
+       "wave": "A",
+       "role_ar": "نهاية الموجة A",
+       "date": "2026-11-15",
+       "price": 2.26,
+       "kind": "H"
+      },
+      {
+       "wave": "B",
+       "role_ar": "نهاية الموجة B",
+       "date": "2026-12-17",
+       "price": 1.64,
+       "kind": "L"
+      },
+      {
+       "wave": "C",
+       "role_ar": "الموجة C الحالية (لسه بتتكون)",
+       "date": "2026-12-21",
+       "price": 1.73,
+       "kind": "H"
+      }
+     ]
+    },
+    {
+     "pattern": "impulse",
+     "stage": "forming",
+     "direction_ar": "موجة دافعة صاعدة",
+     "current_wave": "3 (لسه بتتكون)",
+     "confidence": 0.36,
+     "probability": 0.16,
+     "invalidation": 1.64,
+     "entry_zone": [
+      1.64,
+      2.26
+     ],
+     "targets": [
+      2.958,
+      3.773
+     ],
+     "wave_boundaries": [
+      {
+       "wave": "0",
+       "role_ar": "بداية الموجة 1",
+       "date": "2026-10-26",
+       "price": 1.51,
+       "kind": "L"
+      },
+      {
+       "wave": "1",
+       "role_ar": "نهاية الموجة 1",
+       "date": "2026-11-15",
+       "price": 2.26,
+       "kind": "H"
+      },
+      {
+       "wave": "2",
+       "role_ar": "نهاية الموجة 2",
+       "date": "2026-12-17",
+       "price": 1.64,
+       "kind": "L"
+      },
+      {
+       "wave": "3",
+       "role_ar": "الموجة 3 الحالية (لسه بتتكون)",
+       "date": "2026-12-21",
+       "price": 1.73,
+       "kind": "H"
+      }
+     ]
+    }
+   ],
+   "higher_degree_ar": "موجة دافعة صاعدة",
+   "subwave_wave3_motive": null,
+   "multiscale_note_ar": "الاتجاه عكس الفريم الأكبر، فخلي بالك",
+   "rules_all_pass": true,
+   "invalidation": 1.64,
+   "invalidation_ar": "لو كسر قاع الموجة الخامسة لتحت، يتلغي سيناريو الارتداد",
+   "dist_to_invalidation_pct": 2.4,
+   "rsi14": 38.9,
+   "trend": "downtrend",
+   "wave5_maturity_w5_over_w1": 1.02,
+   "impulse_score": 0.719,
+   "correction_score": 0.041,
+   "gate": {
+    "ranked": false,
+    "reasons": [
+     "not_a_stop"
+    ],
+    "reasons_ar": [
+     "مستوى الإلغاء هنا مش وقف خسارة: لو السعر عداه العد بيتعاد بدل ما يتلغي، فمش بيدخل الترتيب"
+    ]
+   }
+  }
+ }
+}
